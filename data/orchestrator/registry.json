@@ -1061,9 +1061,9 @@
       "agentId": "bc-f446eb24-b13d-4d2e-b46a-e7c4b10976e8",
       "runId": "run-624869d9-9958-48ba-956d-13b84503a7f0",
       "agentUrl": "https://cursor.com/agents/bc-f446eb24-b13d-4d2e-b46a-e7c4b10976e8",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-11-22T14:57:39.947Z",
-      "updatedAt": "2026-11-22T14:57:39.947Z"
+      "updatedAt": "2026-11-22T14:59:13.347Z"
     },
     "scout:property:torre-marina-1br-el-murciélago-manta-ec:rescreen-listing": {
       "workKey": "scout:property:torre-marina-1br-el-murciélago-manta-ec:rescreen-listing",
@@ -1075,9 +1075,9 @@
       "agentId": "bc-04be2a56-5a83-44d5-a009-db1b7140ffcc",
       "runId": "run-caa64ced-d257-42fd-93e4-97faf8baf9a0",
       "agentUrl": "https://cursor.com/agents/bc-04be2a56-5a83-44d5-a009-db1b7140ffcc",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-11-22T14:57:44.016Z",
-      "updatedAt": "2026-11-22T14:57:44.016Z"
+      "updatedAt": "2026-11-22T14:59:13.690Z"
     },
     "scout:property:torremarina-unit-3f-el-murciélago-manta-ec:rescreen-listing": {
       "workKey": "scout:property:torremarina-unit-3f-el-murciélago-manta-ec:rescreen-listing",
@@ -1089,9 +1089,9 @@
       "agentId": "bc-c4b09e41-8e8f-4eca-9264-fd88e31d9a16",
       "runId": "run-dd2e0eac-f50c-4a4f-b5e9-3e49979ed604",
       "agentUrl": "https://cursor.com/agents/bc-c4b09e41-8e8f-4eca-9264-fd88e31d9a16",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-11-22T14:57:52.755Z",
-      "updatedAt": "2026-11-22T14:57:52.755Z"
+      "updatedAt": "2026-11-22T14:59:15.612Z"
     },
     "scout:property:17462-front-beach-rd-unit-31c-panama-city-beach-fl:rescreen-listing": {
       "workKey": "scout:property:17462-front-beach-rd-unit-31c-panama-city-beach-fl:rescreen-listing",
