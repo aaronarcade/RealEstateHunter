@@ -5,16 +5,16 @@
   "listing_url": "https://yapatree.com/buy-properties-cuenca/luxury-ultra-modern-mansion-in-a-gated-community/",
   "market_id": "cuenca-ec",
   "created_at": "2026-08-10T07:00:00Z",
-  "updated_at": "2026-08-21T07:40:00Z",
-  "last_screened_at": "2026-08-10T07:00:00Z",
+  "updated_at": "2026-12-02T03:46:46Z",
+  "last_screened_at": "2026-12-02T03:46:46Z",
   "screening_snapshot": {
     "price": 550000,
     "rough_monthly_rent": 1800,
     "rough_gross_yield": 0.0393,
     "advertised_hoa": null,
-    "screened_at": "2026-08-10T07:00:00Z"
+    "screened_at": "2026-12-02T03:46:46Z"
   },
-  "scout_notes": "Tracker unit researching; luxury SFH — yield screen unlikely to pass. Tracker unit_id=9ddf8229-6a70-4a2c-9433-8e0850909a2e.",
+  "scout_notes": "Rescreen 2026-12-02: yapatree.com direct fetch egress-blocked (curl empty / WebFetch allowlist reject); Supabase MCP needsAuth and tracker unit_id=9ddf8229 unreachable from agent egress. WebSearch for YTS-143-MP / luxury ultra-modern mansion Baños Cuenca / Huizhil-Caballo Campana $550k returned no sold, offline, or price-update signal — treat last-known scrape ask $550,000 (MLS YTS-143-MP; 7/8; ~3,401 sqft gated hillside SFH; 2026-08-10 Cuenca scrape + prior VERIFIED listing) as still marketed. 0% vs 2026-08-10 snapshot (no ≥5% drop trigger). HOA/alícuota still UNKNOWN. Rent refresh: prior Analyst comps $1,400–$2,500/mo (mid $1,800); no indexed uplift for Cuenca luxury 7BR gated SFH LTR. Using $1,800 → 3.93% gross. Optimistic $2,500 still 5.45% (need ~$4,583/mo for 10%, or ask ≤~$216k at $1,800). Prior underwriting REJECTED at 3.23% cap; no price/rent improvement to reopen RESEARCH. Stay ARCHIVED watchlist; rescreen_after +45d; rescreen_count=1.",
   "property_type": "single_family",
   "building_name": "Baños gated hillside residence",
   "unit": "1",
@@ -23,7 +23,7 @@
   "asking_price": 550000,
   "rough_monthly_rent": 1800,
   "rough_gross_yield": 0.0393,
-  "rent_source": "Researcher comps 2026-08-10",
+  "rent_source": "Prior Analyst comps $1,400–$2,500/mo (mid $1,800); live YapaTree refresh blocked by egress",
   "rent_confidence": "MEDIUM",
   "workflow_state": "ARCHIVED",
   "scout_decision": "RESEARCH",
@@ -34,6 +34,7 @@
     "restore_when": "US ACTIVE markets meet volume targets in data/pipeline-status.json (or Manager clears defer)"
   },
   "archive_reason": "watchlist",
-  "rescreen_after": "2026-12-01T00:00:00Z",
+  "rescreen_after": "2027-01-16T03:46:46Z",
+  "rescreen_count": 1,
   "manager_notes": "Manager park 2026-08-21T07:40:00Z: deferred international until US ACTIVE Scout volume targets met. Prior workflow_state=UNDERWRITTEN. Evidence/underwriting artifacts retained on disk. Do not advance Analyst/Auditor while parked. Restore prior_pipeline_state when US targets met."
 }
