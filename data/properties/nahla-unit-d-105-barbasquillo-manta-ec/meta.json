@@ -5,16 +5,16 @@
   "listing_url": "https://trivo.com.ec/propiedades/nahla/",
   "market_id": "manta-ec",
   "created_at": "2026-08-10T05:00:00Z",
-  "updated_at": "2026-08-21T07:40:00Z",
-  "last_screened_at": "2026-08-10T05:00:00Z",
+  "updated_at": "2026-12-02T03:48:00Z",
+  "last_screened_at": "2026-12-02T03:48:00Z",
   "screening_snapshot": {
     "price": 59444,
     "rough_monthly_rent": 500,
     "rough_gross_yield": 0.1009,
     "advertised_hoa": null,
-    "screened_at": "2026-08-10T05:00:00Z"
+    "screened_at": "2026-12-02T03:48:00Z"
   },
-  "scout_notes": "Nahla studio 41.52m², immediate delivery, Airbnb-friendly. Gross yield 10.1% at $500/mo STR estimate.",
+  "scout_notes": "Rescreen 2026-12-02: trivo.com.ec /propiedades/nahla direct fetch egress-blocked (domain not in allowlist; curl empty / WebFetch reject). WebSearch for Nahla Unit D-105 / Barbasquillo / $59,444 / 41.52 m² / trivo.com.ec/propiedades/nahla returned no sold, offline, or price-update signal. Sibling Nahla D-106 (2026-11-16), D-203/D-204 (2026-11-17), Unit 60 (2026-10-20) same Trivo project URL still ARCHIVED — inventory treated as still marketed. Holding last-known Trivo Unidades disponibles ask $59,444 (0% vs 2026-08-10 snapshot; no ≥5% drop trigger). HOA/alícuota still UNKNOWN. Rent refresh from pipeline Barbasquillo studio/1BR: Fez 405/209 size-adjusted $450–$550 (mid $500); D-106 held $500; prior Analyst evidence range $400–$550 (mid $475) — rent not up vs snapshot. Keep $500 → 10.09% gross (need ~$495/mo for 10%); LTR mid $475 → 9.59% would miss screen, but STR/Airbnb-friendly path still supports prior $500. Ask also below property_filters.price_range.min ($75k). Gross still passes scout threshold, but Manager park (manager_defer_us_priority) remains — US ACTIVE volume targets unmet per data/pipeline-status.json; do not unpark/promote to SCREENED without Manager. Stay ARCHIVED watchlist; rescreen_after +45d; rescreen_count=1.",
   "property_type": "condo",
   "building_name": "Nahla",
   "unit": "D-105",
@@ -23,7 +23,7 @@
   "asking_price": 59444,
   "rough_monthly_rent": 500,
   "rough_gross_yield": 0.1009,
-  "rent_source": "FazWaz 1BR median + STR premium",
+  "rent_source": "Fez 405/209 Barbasquillo suite comps $450–$550 (mid $500); D-106 held $500; prior Analyst evidence $400–$550; live Trivo/FazWaz refresh blocked by egress",
   "rent_confidence": "MEDIUM",
   "workflow_state": "ARCHIVED",
   "scout_decision": "RESEARCH",
@@ -34,6 +34,7 @@
     "restore_when": "US ACTIVE markets meet volume targets in data/pipeline-status.json (or Manager clears defer)"
   },
   "archive_reason": "watchlist",
-  "rescreen_after": "2026-12-01T00:00:00Z",
+  "rescreen_after": "2027-01-16T03:48:00Z",
+  "rescreen_count": 1,
   "manager_notes": "Manager park 2026-08-21T07:40:00Z: deferred international until US ACTIVE Scout volume targets met. Prior workflow_state=READY_FOR_UNDERWRITING. Evidence/underwriting artifacts retained on disk. Do not advance Analyst/Auditor while parked. Restore prior_pipeline_state when US targets met."
 }
