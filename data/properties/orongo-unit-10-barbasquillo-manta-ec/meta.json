@@ -5,16 +5,16 @@
   "listing_url": "https://trivo.com.ec/propiedades/orongo/",
   "market_id": "manta-ec",
   "created_at": "2026-08-10T05:00:00Z",
-  "updated_at": "2026-08-21T07:40:00Z",
-  "last_screened_at": "2026-08-10T05:00:00Z",
+  "updated_at": "2026-12-03T08:27:00Z",
+  "last_screened_at": "2026-12-03T08:27:00Z",
   "screening_snapshot": {
     "price": 49912,
     "rough_monthly_rent": 450,
     "rough_gross_yield": 0.1082,
     "advertised_hoa": null,
-    "screened_at": "2026-08-10T05:00:00Z"
+    "screened_at": "2026-12-03T08:27:00Z"
   },
-  "scout_notes": "Pre-sale studio 44.39m² piso 1. Gross yield 10.8% at $450/mo LTR estimate.",
+  "scout_notes": "Rescreen 2026-12-03: trivo.com.ec /propiedades/orongo/ and orongoconstructores.com direct fetch egress-blocked (domains not in allowlist; curl empty / WebFetch reject). WebSearch for Orongo Unit 10 / Barbasquillo / $49,912 / 44.39 m² / trivo.com.ec/propiedades/orongo returned no sold, offline, or price-update signal. Sibling Orongo Unit 12 (2026-11-18) same Trivo project URL still ARCHIVED; Units 11/13/21 still ARCHIVED on same URL — inventory treated as still marketed (Aug scrape listing_url still Trivo Orongo). Holding last-known Trivo Unidades disponibles ask $49,912 (0% vs 2026-08-10 snapshot; no ≥5% drop trigger). HOA/alícuota still UNKNOWN. Rent refresh from pipeline Barbasquillo studio/1BR: Orongo 12 held $450; Nahla D-105/D-106 $500; Fez 209/405 $450–$550 mid $500; prior Analyst evidence $375–$500 mid $425 — rent not up vs snapshot. Keep $450 → 10.82% gross (need ~$416/mo for 10%); Analyst mid $425 → 10.22% still passes. Ask also below property_filters.price_range.min ($75k). Gross still passes scout threshold, but Manager park (manager_defer_us_priority) remains — US ACTIVE volume targets unmet per data/pipeline-status.json; do not unpark/promote to SCREENED without Manager. Stay ARCHIVED watchlist; rescreen_after +45d; rescreen_count=1.",
   "property_type": "condo",
   "building_name": "Orongo",
   "unit": "10",
@@ -23,7 +23,7 @@
   "asking_price": 49912,
   "rough_monthly_rent": 450,
   "rough_gross_yield": 0.1082,
-  "rent_source": "FazWaz Manta 1BR median $419/mo, adjusted",
+  "rent_source": "Orongo 12 held $450; Nahla D-105/D-106 $500; Fez 209/405 Barbasquillo suite comps $450–$550; prior Analyst evidence $375–$500 mid $425 — live Trivo/FazWaz refresh blocked by egress",
   "rent_confidence": "MEDIUM",
   "workflow_state": "ARCHIVED",
   "scout_decision": "RESEARCH",
@@ -34,6 +34,7 @@
     "restore_when": "US ACTIVE markets meet volume targets in data/pipeline-status.json (or Manager clears defer)"
   },
   "archive_reason": "watchlist",
-  "rescreen_after": "2026-12-01T00:00:00Z",
+  "rescreen_after": "2027-01-17T08:27:00Z",
+  "rescreen_count": 1,
   "manager_notes": "Manager park 2026-08-21T07:40:00Z: deferred international until US ACTIVE Scout volume targets met. Prior workflow_state=READY_FOR_UNDERWRITING. Evidence/underwriting artifacts retained on disk. Do not advance Analyst/Auditor while parked. Restore prior_pipeline_state when US targets met."
 }
