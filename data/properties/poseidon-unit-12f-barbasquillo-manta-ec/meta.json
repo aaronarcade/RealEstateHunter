@@ -5,16 +5,16 @@
   "listing_url": "https://ecuador.propertyshelf.com/en/front-page/rs1800320",
   "market_id": "manta-ec",
   "created_at": "2026-08-10T05:00:00Z",
-  "updated_at": "2026-08-21T07:40:00Z",
-  "last_screened_at": "2026-08-10T05:00:00Z",
+  "updated_at": "2026-12-04T15:31:11Z",
+  "last_screened_at": "2026-12-04T15:31:11Z",
   "screening_snapshot": {
     "price": 139000,
     "rough_monthly_rent": 1200,
     "rough_gross_yield": 0.1036,
     "advertised_hoa": 185,
-    "screened_at": "2026-08-10T05:00:00Z"
+    "screened_at": "2026-12-04T15:31:11Z"
   },
-  "scout_notes": "1/1 corner unit; listing cites 'most popular rental unit' in building. STR estimate $1,200/mo (El Murciélago oceanfront 2BR rents $1,200/mo per MLS rl2600064). Gross 10.4%; adjusted (1200-185)*12/139000 = 8.8% — passes gross screen, HOA flagged.",
+  "scout_notes": "Rescreen 2026-12-04: ecuador.propertyshelf.com/en/front-page/rs1800320 and mls.mls-ecuador.com / mls-ecuador.com RS1800320 direct fetch egress-blocked (domains not in allowlist; curl SSL_ERROR_SYSCALL / WebFetch reject). WebSearch for RS1800320 / Poseidon Unit 12F / Barbasquillo / $139,000 returned no sold, offline, or price-update signal. Sibling Poseidon 7F (RS2600215, 2026-11-20) and 9F (RS2500096, 2026-11-19) still ARCHIVED treating building inventory as marketed — hold last-known Active ask $139,000 / HOA $185 (0% vs 2026-08-10 snapshot; no ≥5% drop trigger). Rent refresh: prior Analyst evidence 1BR 69m² LTR/STR mid $900 (range $750–$1,100); optimistic STR $1,200 (El Murciélago oceanfront 2BR MLS rl2600064 + listing rental-popularity claim) not up vs snapshot. Keep $1,200 → 10.36% gross; HOA-adj (1200−185)×12/139000 ≈ 8.8% (≥8% condo check). Analyst mid $900 → 7.8% gross would miss 10% screen (need ~$1,158/mo at $139k). 1BR also below beds_min=2. Gross still passes optimistic scout path, but Manager park (manager_defer_us_priority) remains — US ACTIVE volume targets unmet per data/pipeline-status.json; do not unpark/promote to SCREENED without Manager. Stay ARCHIVED watchlist; rescreen_after +45d; rescreen_count=1.",
   "property_type": "condo",
   "building_name": "Poseidon",
   "unit": "12F",
@@ -24,7 +24,7 @@
   "rough_monthly_rent": 1200,
   "rough_gross_yield": 0.1036,
   "advertised_hoa": 185,
-  "rent_source": "Comparable Poseidon/oceanfront STR; listing rental popularity claim",
+  "rent_source": "Optimistic Poseidon/oceanfront STR $1,200; Analyst 1BR mid $900 ($750–$1,100) — live PropertyShelf/MLS refresh blocked by egress",
   "rent_confidence": "MEDIUM",
   "workflow_state": "ARCHIVED",
   "scout_decision": "RESEARCH",
@@ -35,6 +35,7 @@
     "restore_when": "US ACTIVE markets meet volume targets in data/pipeline-status.json (or Manager clears defer)"
   },
   "archive_reason": "watchlist",
-  "rescreen_after": "2026-12-01T00:00:00Z",
+  "rescreen_after": "2027-01-18T15:31:11Z",
+  "rescreen_count": 1,
   "manager_notes": "Manager park 2026-08-21T07:40:00Z: deferred international until US ACTIVE Scout volume targets met. Prior workflow_state=READY_FOR_UNDERWRITING. Evidence/underwriting artifacts retained on disk. Do not advance Analyst/Auditor while parked. Restore prior_pipeline_state when US targets met."
 }
