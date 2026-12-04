@@ -1218,6 +1218,48 @@
       "status": "ERROR",
       "createdAt": "2026-12-02T03:46:22.174Z",
       "updatedAt": "2026-12-02T03:47:15.314Z"
+    },
+    "scout:property:orongo-unit-13-barbasquillo-manta-ec:rescreen-listing": {
+      "workKey": "scout:property:orongo-unit-13-barbasquillo-manta-ec:rescreen-listing",
+      "role": "scout",
+      "subjectType": "property",
+      "subjectId": "orongo-unit-13-barbasquillo-manta-ec",
+      "action": "rescreen-listing",
+      "branch": "main",
+      "agentId": "bc-f1ff3ad0-f562-4e29-a138-75a76b63c081",
+      "runId": "run-4c475a20-dae2-4aa1-a71e-e1b4a4f03f79",
+      "agentUrl": "https://cursor.com/agents/bc-f1ff3ad0-f562-4e29-a138-75a76b63c081",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-04T15:30:33.975Z",
+      "updatedAt": "2026-12-04T15:30:33.975Z"
+    },
+    "scout:property:orongo-unit-21-barbasquillo-manta-ec:rescreen-listing": {
+      "workKey": "scout:property:orongo-unit-21-barbasquillo-manta-ec:rescreen-listing",
+      "role": "scout",
+      "subjectType": "property",
+      "subjectId": "orongo-unit-21-barbasquillo-manta-ec",
+      "action": "rescreen-listing",
+      "branch": "main",
+      "agentId": "bc-e8a1e913-59ea-4a85-89f3-b8096e8fa8a7",
+      "runId": "run-34f686fd-f44f-42c1-8c89-f8ca9d3468c2",
+      "agentUrl": "https://cursor.com/agents/bc-e8a1e913-59ea-4a85-89f3-b8096e8fa8a7",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-04T15:30:39.083Z",
+      "updatedAt": "2026-12-04T15:30:39.083Z"
+    },
+    "scout:property:poseidon-unit-12f-barbasquillo-manta-ec:rescreen-listing": {
+      "workKey": "scout:property:poseidon-unit-12f-barbasquillo-manta-ec:rescreen-listing",
+      "role": "scout",
+      "subjectType": "property",
+      "subjectId": "poseidon-unit-12f-barbasquillo-manta-ec",
+      "action": "rescreen-listing",
+      "branch": "main",
+      "agentId": "bc-c17318bb-2c6e-4676-b6d5-55f2bfd15f28",
+      "runId": "run-2f390e37-22c8-46b7-91a7-d10fbdb1fcf8",
+      "agentUrl": "https://cursor.com/agents/bc-c17318bb-2c6e-4676-b6d5-55f2bfd15f28",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-04T15:30:44.128Z",
+      "updatedAt": "2026-12-04T15:30:44.128Z"
     }
   }
 }
