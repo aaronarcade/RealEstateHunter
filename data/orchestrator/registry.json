@@ -1260,6 +1260,48 @@
       "status": "ERROR",
       "createdAt": "2026-12-04T15:30:44.128Z",
       "updatedAt": "2026-12-04T15:32:01.338Z"
+    },
+    "scout:property:quito-nayon-tanda-3br-house-ec:rescreen-listing": {
+      "workKey": "scout:property:quito-nayon-tanda-3br-house-ec:rescreen-listing",
+      "role": "scout",
+      "subjectType": "property",
+      "subjectId": "quito-nayon-tanda-3br-house-ec",
+      "action": "rescreen-listing",
+      "branch": "main",
+      "agentId": "bc-16113706-7933-4711-a160-d4f00f26f518",
+      "runId": "run-cc42a594-9163-4711-9c17-370b7896b37c",
+      "agentUrl": "https://cursor.com/agents/bc-16113706-7933-4711-a160-d4f00f26f518",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-05T15:59:21.717Z",
+      "updatedAt": "2026-12-05T15:59:21.717Z"
+    },
+    "scout:property:suite-vista-mar-centro-manta-ec:rescreen-listing": {
+      "workKey": "scout:property:suite-vista-mar-centro-manta-ec:rescreen-listing",
+      "role": "scout",
+      "subjectType": "property",
+      "subjectId": "suite-vista-mar-centro-manta-ec",
+      "action": "rescreen-listing",
+      "branch": "main",
+      "agentId": "bc-8c992cdc-6f2e-40ec-b580-8bd59cd91ba9",
+      "runId": "run-64bc1961-a059-4289-b1dd-0f1ecf440d21",
+      "agentUrl": "https://cursor.com/agents/bc-8c992cdc-6f2e-40ec-b580-8bd59cd91ba9",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-05T15:59:25.941Z",
+      "updatedAt": "2026-12-05T15:59:25.941Z"
+    },
+    "scout:property:torre-del-sol-barbasquillo-manta-ec:rescreen-listing": {
+      "workKey": "scout:property:torre-del-sol-barbasquillo-manta-ec:rescreen-listing",
+      "role": "scout",
+      "subjectType": "property",
+      "subjectId": "torre-del-sol-barbasquillo-manta-ec",
+      "action": "rescreen-listing",
+      "branch": "main",
+      "agentId": "bc-8147fcee-f732-4823-ba5e-3bbee9138827",
+      "runId": "run-4c783e84-e220-4f5f-a517-b74e3cff5b97",
+      "agentUrl": "https://cursor.com/agents/bc-8147fcee-f732-4823-ba5e-3bbee9138827",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-05T15:59:29.752Z",
+      "updatedAt": "2026-12-05T15:59:29.752Z"
     }
   }
 }
