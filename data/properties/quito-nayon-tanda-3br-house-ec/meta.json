@@ -5,16 +5,16 @@
   "listing_url": "https://www.realtor.com/international/ec/house-for-sale-in-nayon-quito-tanda-quito-pichincha-310109305274/",
   "market_id": "quito-ec",
   "created_at": "2026-08-10T07:00:00Z",
-  "updated_at": "2026-08-21T07:40:00Z",
-  "last_screened_at": "2026-08-10T07:00:00Z",
+  "updated_at": "2026-12-05T16:02:00Z",
+  "last_screened_at": "2026-12-05T16:02:00Z",
   "screening_snapshot": {
     "price": 380000,
     "rough_monthly_rent": 1400,
     "rough_gross_yield": 0.0442,
     "advertised_hoa": null,
-    "screened_at": "2026-08-10T07:00:00Z"
+    "screened_at": "2026-12-05T16:02:00Z"
   },
-  "scout_notes": "MLS RS2600326. Valley luxury SFH. Tracker unit_id=46818929-b408-4715-a5f0-caf101f7a705.",
+  "scout_notes": "Rescreen 2026-12-05: realtor.com international /house-for-sale-in-nayon-quito-tanda-quito-pichincha-310109305274/ and mls-ecuador.com direct fetch egress-blocked (domains not in allowlist; curl empty / WebFetch reject). Supabase MCP needsAuth and tracker unit_id=46818929-b408-4715-a5f0-caf101f7a705 unreachable. WebSearch for RS2600326 / Nayón Tanda Quito 3BR house / $380k / realtor 310109305274 returned no sold, offline, or price-update signal — treat last-known MLS ask $380,000 (RS2600326; valley luxury SFH 3/3.5) as still marketed. 0% vs 2026-08-10 snapshot (no ≥5% drop trigger). HOA/alícuota still UNKNOWN. Rent refresh from prior Analyst evidence $1,000–$2,000 mid $1,400 (YapaTree/FazWaz/GringoPost/MLS comps 2026-08-10) — no indexed uplift found for Nayón/Tanda 3BR LTR; rent not up vs snapshot. Keep $1,400 → 4.42% gross. Optimistic $2,000 still 6.32% (need ~$3,167/mo for 10%, or ask ≤~$168k at $1,400). No rescreen trigger met; yield still far below 10%. Manager park (manager_defer_us_priority) also remains. Stay ARCHIVED watchlist; rescreen_after +45d; rescreen_count=1.",
   "property_type": "single_family",
   "building_name": "Nayón–Tanda residence",
   "unit": "1",
@@ -23,7 +23,7 @@
   "asking_price": 380000,
   "rough_monthly_rent": 1400,
   "rough_gross_yield": 0.0442,
-  "rent_source": "Researcher comps 2026-08-10",
+  "rent_source": "Prior Analyst comps $1,000–$2,000/mo (mid $1,400); live realtor.com / MLS Ecuador refresh blocked by egress",
   "rent_confidence": "MEDIUM",
   "workflow_state": "ARCHIVED",
   "scout_decision": "RESEARCH",
@@ -34,6 +34,7 @@
     "restore_when": "US ACTIVE markets meet volume targets in data/pipeline-status.json (or Manager clears defer)"
   },
   "archive_reason": "watchlist",
-  "rescreen_after": "2026-12-01T00:00:00Z",
+  "rescreen_after": "2027-01-19T16:02:00Z",
+  "rescreen_count": 1,
   "manager_notes": "Manager park 2026-08-21T07:40:00Z: deferred international until US ACTIVE Scout volume targets met. Prior workflow_state=READY_FOR_UNDERWRITING. Evidence/underwriting artifacts retained on disk. Do not advance Analyst/Auditor while parked. Restore prior_pipeline_state when US targets met."
 }
