@@ -557,9 +557,9 @@
       "agentId": "bc-b14d7081-a622-437c-ae1d-39b21e3a806f",
       "runId": "run-b3f19dd7-d68a-4b2b-a03a-c81fb03f0ccb",
       "agentUrl": "https://cursor.com/agents/bc-b14d7081-a622-437c-ae1d-39b21e3a806f",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-09T21:54:03.970Z",
-      "updatedAt": "2026-12-09T21:54:03.970Z"
+      "updatedAt": "2026-12-09T21:55:33.044Z"
     },
     "scout:property:arrecife-unit-5f-umiña-manta-ec:rescreen-listing": {
       "workKey": "scout:property:arrecife-unit-5f-umiña-manta-ec:rescreen-listing",
@@ -571,9 +571,9 @@
       "agentId": "bc-082161cc-8fb3-4520-af80-fda04bdf408c",
       "runId": "run-118d2c5f-e981-44eb-a585-0b59e073dbd0",
       "agentUrl": "https://cursor.com/agents/bc-082161cc-8fb3-4520-af80-fda04bdf408c",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-09T21:54:08.703Z",
-      "updatedAt": "2026-12-09T21:54:08.703Z"
+      "updatedAt": "2026-12-09T21:55:33.434Z"
     },
     "scout:property:barbasquillo-2br-apt-230k-manta-ec:rescreen-listing": {
       "workKey": "scout:property:barbasquillo-2br-apt-230k-manta-ec:rescreen-listing",
@@ -1117,9 +1117,9 @@
       "agentId": "bc-75e04ffd-3156-4af9-bb30-fcc81f898561",
       "runId": "run-54f34d31-cd46-44b4-8bc5-966a84319809",
       "agentUrl": "https://cursor.com/agents/bc-75e04ffd-3156-4af9-bb30-fcc81f898561",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-09T21:53:59.505Z",
-      "updatedAt": "2026-12-09T21:53:59.505Z"
+      "updatedAt": "2026-12-09T21:55:34.577Z"
     },
     "scout:property:9860-s-thomas-dr-unit-917-panama-city-beach-fl:rescreen-listing": {
       "workKey": "scout:property:9860-s-thomas-dr-unit-917-panama-city-beach-fl:rescreen-listing",
