@@ -554,12 +554,12 @@
       "subjectId": "3br-oceanfront-gem-manta-ec",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-38f81c9f-b667-44e7-bfe1-45ff7b4d44e1",
-      "runId": "run-ad84180d-0ad8-4356-8ded-6b607aed0b35",
-      "agentUrl": "https://cursor.com/agents/bc-38f81c9f-b667-44e7-bfe1-45ff7b4d44e1",
-      "status": "ERROR",
-      "createdAt": "2026-11-09T16:58:18.299Z",
-      "updatedAt": "2026-11-09T17:00:00.376Z"
+      "agentId": "bc-b14d7081-a622-437c-ae1d-39b21e3a806f",
+      "runId": "run-b3f19dd7-d68a-4b2b-a03a-c81fb03f0ccb",
+      "agentUrl": "https://cursor.com/agents/bc-b14d7081-a622-437c-ae1d-39b21e3a806f",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-09T21:54:03.970Z",
+      "updatedAt": "2026-12-09T21:54:03.970Z"
     },
     "scout:property:arrecife-unit-5f-umiña-manta-ec:rescreen-listing": {
       "workKey": "scout:property:arrecife-unit-5f-umiña-manta-ec:rescreen-listing",
@@ -568,12 +568,12 @@
       "subjectId": "arrecife-unit-5f-umiña-manta-ec",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-f83ccb84-b856-4c18-9aae-c1bb4c4d3e01",
-      "runId": "run-f3d19b59-4725-47cc-94df-0792f054255e",
-      "agentUrl": "https://cursor.com/agents/bc-f83ccb84-b856-4c18-9aae-c1bb4c4d3e01",
-      "status": "ERROR",
-      "createdAt": "2026-11-09T16:58:26.130Z",
-      "updatedAt": "2026-11-09T17:00:00.971Z"
+      "agentId": "bc-082161cc-8fb3-4520-af80-fda04bdf408c",
+      "runId": "run-118d2c5f-e981-44eb-a585-0b59e073dbd0",
+      "agentUrl": "https://cursor.com/agents/bc-082161cc-8fb3-4520-af80-fda04bdf408c",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-09T21:54:08.703Z",
+      "updatedAt": "2026-12-09T21:54:08.703Z"
     },
     "scout:property:barbasquillo-2br-apt-230k-manta-ec:rescreen-listing": {
       "workKey": "scout:property:barbasquillo-2br-apt-230k-manta-ec:rescreen-listing",
@@ -1114,12 +1114,12 @@
       "subjectId": "225-celebration-pl-unit-526-celebration-fl",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-6ad9da93-28a7-4bd3-b3af-6018fa835706",
-      "runId": "run-be67b583-587f-46a3-aa03-d1ca565b6e49",
-      "agentUrl": "https://cursor.com/agents/bc-6ad9da93-28a7-4bd3-b3af-6018fa835706",
-      "status": "ERROR",
-      "createdAt": "2026-10-10T13:08:55.195Z",
-      "updatedAt": "2026-10-10T13:10:33.207Z"
+      "agentId": "bc-75e04ffd-3156-4af9-bb30-fcc81f898561",
+      "runId": "run-54f34d31-cd46-44b4-8bc5-966a84319809",
+      "agentUrl": "https://cursor.com/agents/bc-75e04ffd-3156-4af9-bb30-fcc81f898561",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-09T21:53:59.505Z",
+      "updatedAt": "2026-12-09T21:53:59.505Z"
     },
     "scout:property:9860-s-thomas-dr-unit-917-panama-city-beach-fl:rescreen-listing": {
       "workKey": "scout:property:9860-s-thomas-dr-unit-917-panama-city-beach-fl:rescreen-listing",
