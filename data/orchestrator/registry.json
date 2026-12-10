@@ -582,12 +582,12 @@
       "subjectId": "barbasquillo-2br-apt-230k-manta-ec",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-ebb35432-d3bf-4e18-bc00-a3f889b53802",
-      "runId": "run-5f3c5b6c-4eed-432e-9d2b-d324dc029651",
-      "agentUrl": "https://cursor.com/agents/bc-ebb35432-d3bf-4e18-bc00-a3f889b53802",
-      "status": "ERROR",
-      "createdAt": "2026-11-09T16:58:32.914Z",
-      "updatedAt": "2026-11-09T17:00:02.817Z"
+      "agentId": "bc-b4aa15ac-ae95-4843-b803-eb6cf72cd1db",
+      "runId": "run-06336bad-6ecf-41d7-affc-7cbca81e9746",
+      "agentUrl": "https://cursor.com/agents/bc-b4aa15ac-ae95-4843-b803-eb6cf72cd1db",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-10T23:39:35.769Z",
+      "updatedAt": "2026-12-10T23:39:35.769Z"
     },
     "scout:property:barbasquillo-3br-apt-manta-ec:rescreen-listing": {
       "workKey": "scout:property:barbasquillo-3br-apt-manta-ec:rescreen-listing",
@@ -596,12 +596,12 @@
       "subjectId": "barbasquillo-3br-apt-manta-ec",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-3e1bbfbd-c3a9-4085-ac93-9661fba5ea27",
-      "runId": "run-78b40d30-2567-4b1b-b2e5-6087d1e05e07",
-      "agentUrl": "https://cursor.com/agents/bc-3e1bbfbd-c3a9-4085-ac93-9661fba5ea27",
-      "status": "ERROR",
-      "createdAt": "2026-10-10T13:08:57.964Z",
-      "updatedAt": "2026-10-10T13:10:32.384Z"
+      "agentId": "bc-cc1bc50d-9e9c-4fe3-94a5-739e0529d559",
+      "runId": "run-45059e87-b524-4c3b-a91e-736f80cd2b4b",
+      "agentUrl": "https://cursor.com/agents/bc-cc1bc50d-9e9c-4fe3-94a5-739e0529d559",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-10T23:39:40.383Z",
+      "updatedAt": "2026-12-10T23:39:40.383Z"
     },
     "scout:property:buzios-3br-oceanfront-barbasquillo-manta-ec:rescreen-listing": {
       "workKey": "scout:property:buzios-3br-oceanfront-barbasquillo-manta-ec:rescreen-listing",
@@ -1128,12 +1128,12 @@
       "subjectId": "9860-s-thomas-dr-unit-917-panama-city-beach-fl",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-bcf16f3c-fee2-44bd-9949-69f3318920a6",
-      "runId": "run-fa95bbc8-6a1e-4651-87ab-6f8f4ea438ba",
-      "agentUrl": "https://cursor.com/agents/bc-bcf16f3c-fee2-44bd-9949-69f3318920a6",
-      "status": "ERROR",
-      "createdAt": "2026-10-11T13:37:52.192Z",
-      "updatedAt": "2026-10-11T13:44:40.709Z"
+      "agentId": "bc-3006f0eb-7bb8-486c-acaf-3bce2421355a",
+      "runId": "run-5dd2f9f7-822f-4fe7-ae91-d1862ff58c26",
+      "agentUrl": "https://cursor.com/agents/bc-3006f0eb-7bb8-486c-acaf-3bce2421355a",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-10T23:39:31.835Z",
+      "updatedAt": "2026-12-10T23:39:31.835Z"
     },
     "scout:property:cuenca-ingenieros-3br-condo-house-ec:rescreen-listing": {
       "workKey": "scout:property:cuenca-ingenieros-3br-condo-house-ec:rescreen-listing",
