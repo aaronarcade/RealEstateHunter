@@ -585,9 +585,9 @@
       "agentId": "bc-b4aa15ac-ae95-4843-b803-eb6cf72cd1db",
       "runId": "run-06336bad-6ecf-41d7-affc-7cbca81e9746",
       "agentUrl": "https://cursor.com/agents/bc-b4aa15ac-ae95-4843-b803-eb6cf72cd1db",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-10T23:39:35.769Z",
-      "updatedAt": "2026-12-10T23:39:35.769Z"
+      "updatedAt": "2026-12-10T23:40:59.688Z"
     },
     "scout:property:barbasquillo-3br-apt-manta-ec:rescreen-listing": {
       "workKey": "scout:property:barbasquillo-3br-apt-manta-ec:rescreen-listing",
@@ -599,9 +599,9 @@
       "agentId": "bc-cc1bc50d-9e9c-4fe3-94a5-739e0529d559",
       "runId": "run-45059e87-b524-4c3b-a91e-736f80cd2b4b",
       "agentUrl": "https://cursor.com/agents/bc-cc1bc50d-9e9c-4fe3-94a5-739e0529d559",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-10T23:39:40.383Z",
-      "updatedAt": "2026-12-10T23:39:40.383Z"
+      "updatedAt": "2026-12-10T23:41:00.039Z"
     },
     "scout:property:buzios-3br-oceanfront-barbasquillo-manta-ec:rescreen-listing": {
       "workKey": "scout:property:buzios-3br-oceanfront-barbasquillo-manta-ec:rescreen-listing",
@@ -1131,9 +1131,9 @@
       "agentId": "bc-3006f0eb-7bb8-486c-acaf-3bce2421355a",
       "runId": "run-5dd2f9f7-822f-4fe7-ae91-d1862ff58c26",
       "agentUrl": "https://cursor.com/agents/bc-3006f0eb-7bb8-486c-acaf-3bce2421355a",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-10T23:39:31.835Z",
-      "updatedAt": "2026-12-10T23:39:31.835Z"
+      "updatedAt": "2026-12-10T23:41:00.336Z"
     },
     "scout:property:cuenca-ingenieros-3br-condo-house-ec:rescreen-listing": {
       "workKey": "scout:property:cuenca-ingenieros-3br-condo-house-ec:rescreen-listing",
