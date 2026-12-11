@@ -610,12 +610,12 @@
       "subjectId": "buzios-3br-oceanfront-barbasquillo-manta-ec",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-26fa60cb-36a4-4efd-8298-314231d4fc33",
-      "runId": "run-d1c8054e-22bb-4257-877d-f4de857e5df0",
-      "agentUrl": "https://cursor.com/agents/bc-26fa60cb-36a4-4efd-8298-314231d4fc33",
-      "status": "ERROR",
-      "createdAt": "2026-10-11T13:37:55.399Z",
-      "updatedAt": "2026-10-11T13:44:39.432Z"
+      "agentId": "bc-703394b7-43fe-478f-9c11-750399b24579",
+      "runId": "run-53f3199f-d6fa-4775-baaa-77b6c4f3a4a6",
+      "agentUrl": "https://cursor.com/agents/bc-703394b7-43fe-478f-9c11-750399b24579",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-11T23:59:49.429Z",
+      "updatedAt": "2026-12-11T23:59:49.429Z"
     },
     "scout:property:ciudad-del-mar-2br-oceanfront-manta-ec:rescreen-listing": {
       "workKey": "scout:property:ciudad-del-mar-2br-oceanfront-manta-ec:rescreen-listing",
@@ -624,12 +624,12 @@
       "subjectId": "ciudad-del-mar-2br-oceanfront-manta-ec",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-cbb890db-5e82-44d9-842d-f05b4c2a9d14",
-      "runId": "run-d36a9975-2313-4ad7-98dd-3e2634b4489b",
-      "agentUrl": "https://cursor.com/agents/bc-cbb890db-5e82-44d9-842d-f05b4c2a9d14",
-      "status": "ERROR",
-      "createdAt": "2026-10-11T13:37:58.861Z",
-      "updatedAt": "2026-10-11T13:44:39.848Z"
+      "agentId": "bc-099167f0-b7ff-4c43-8b4c-e2872d3192da",
+      "runId": "run-4e7fec94-1fd9-4a04-9b3b-727cb2816b81",
+      "agentUrl": "https://cursor.com/agents/bc-099167f0-b7ff-4c43-8b4c-e2872d3192da",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-11T23:59:52.580Z",
+      "updatedAt": "2026-12-11T23:59:52.580Z"
     },
     "scout:property:ciudad-del-mar-3br-condo-manta-ec:rescreen-listing": {
       "workKey": "scout:property:ciudad-del-mar-3br-condo-manta-ec:rescreen-listing",
