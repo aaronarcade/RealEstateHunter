@@ -638,12 +638,12 @@
       "subjectId": "ciudad-del-mar-3br-condo-manta-ec",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-886c1f87-3c0d-4fe3-9999-024ca43e730d",
-      "runId": "run-f60a15d8-b342-4e84-ac05-4258844954c8",
-      "agentUrl": "https://cursor.com/agents/bc-886c1f87-3c0d-4fe3-9999-024ca43e730d",
-      "status": "ERROR",
-      "createdAt": "2026-11-12T15:40:15.237Z",
-      "updatedAt": "2026-11-12T15:42:37.885Z"
+      "agentId": "bc-00e01bf7-d5c5-4db3-8526-cb821d47fd8d",
+      "runId": "run-40d8920e-ae49-499c-b903-e0ecffdf37fc",
+      "agentUrl": "https://cursor.com/agents/bc-00e01bf7-d5c5-4db3-8526-cb821d47fd8d",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-12T22:49:49.125Z",
+      "updatedAt": "2026-12-12T22:49:49.125Z"
     },
     "scout:property:dep-manta-2br-ocean-view-manta-ec:rescreen-listing": {
       "workKey": "scout:property:dep-manta-2br-ocean-view-manta-ec:rescreen-listing",
@@ -666,12 +666,12 @@
       "subjectId": "departamento-vista-mar-2br-manta-ec",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-dd1f4c8c-4d5e-4356-871f-00d9a4a0b8ba",
-      "runId": "run-f124e6c3-c456-46d4-b3f8-b222475c0539",
-      "agentUrl": "https://cursor.com/agents/bc-dd1f4c8c-4d5e-4356-871f-00d9a4a0b8ba",
-      "status": "ERROR",
-      "createdAt": "2026-11-12T15:40:19.395Z",
-      "updatedAt": "2026-11-12T15:42:37.928Z"
+      "agentId": "bc-c03c8062-c632-4bc0-9501-d67373ef816f",
+      "runId": "run-e134cee7-6824-4055-83e7-2de3f507a472",
+      "agentUrl": "https://cursor.com/agents/bc-c03c8062-c632-4bc0-9501-d67373ef816f",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-12T22:49:53.045Z",
+      "updatedAt": "2026-12-12T22:49:53.045Z"
     },
     "scout:property:edificio-buzios-3br-manta-ec:rescreen-listing": {
       "workKey": "scout:property:edificio-buzios-3br-manta-ec:rescreen-listing",
@@ -680,12 +680,12 @@
       "subjectId": "edificio-buzios-3br-manta-ec",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-a36aac94-0285-4dcf-ad43-5bff4771fbf0",
-      "runId": "run-6e2e5df5-803b-4f4c-957c-3252402f0f02",
-      "agentUrl": "https://cursor.com/agents/bc-a36aac94-0285-4dcf-ad43-5bff4771fbf0",
-      "status": "ERROR",
-      "createdAt": "2026-11-12T15:40:31.153Z",
-      "updatedAt": "2026-11-12T15:42:39.420Z"
+      "agentId": "bc-95cfc228-5b10-4a36-aa4a-7c335261adcc",
+      "runId": "run-5932fd18-f6bb-4ff9-93fa-e5f7bb0014ad",
+      "agentUrl": "https://cursor.com/agents/bc-95cfc228-5b10-4a36-aa4a-7c335261adcc",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-12T22:49:56.984Z",
+      "updatedAt": "2026-12-12T22:49:56.984Z"
     },
     "scout:property:el-faro-unit-2f-ciudad-del-mar-manta-ec:rescreen-listing": {
       "workKey": "scout:property:el-faro-unit-2f-ciudad-del-mar-manta-ec:rescreen-listing",
