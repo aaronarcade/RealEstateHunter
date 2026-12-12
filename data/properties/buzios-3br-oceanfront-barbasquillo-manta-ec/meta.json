@@ -5,16 +5,16 @@
   "listing_url": "https://www.ecuadorshoresrealty.com/property/three-bedroom-turnkey-beachfront-condo-ready-for-you-to-enjoy-manta-ecuador-real-estate/",
   "market_id": "manta-ec",
   "created_at": "2026-08-10T05:00:00Z",
-  "updated_at": "2026-11-10T15:20:00Z",
-  "last_screened_at": "2026-11-10T15:20:00Z",
+  "updated_at": "2026-12-12T00:05:00Z",
+  "last_screened_at": "2026-12-12T00:05:00Z",
   "screening_snapshot": {
     "price": 259990,
     "rough_monthly_rent": 1300,
     "rough_gross_yield": 0.06,
     "advertised_hoa": 270,
-    "screened_at": "2026-11-10T15:20:00Z"
+    "screened_at": "2026-12-12T00:05:00Z"
   },
-  "scout_notes": "Rescreen 2026-11-10: ecuadorshoresrealty.com / mls.mls-ecuador.com / Rentberry / icasas / FazWaz / realtor.com direct fetch egress-blocked (domains not in allowlist; curl SSL fail / WebFetch reject). WebSearch for ESR1021 / Busios-Buzios turnkey beachfront / Barbasquillo $259,990 / Ecuador Shores Realty returned no sold, offline, or price-update signal. Holding last-known ESR ask $259,990 / HOA $270 (0% vs 2026-10-11 snapshot; no ≥5% price-drop trigger). Rent refresh: no indexed rent-up vs prior Buzios 3BR comps $1,300 (Rentberry 6F / icasas oceanfront) and Barbasquillo $1,200–$1,500. Keep $1,300 → 6.0% gross; HOA-adj (1300−270)×12/259990 ≈ 4.8%. Optimistic $1,500 still 6.9% (need ~$2,167/mo for 10%). No rescreen trigger met. Stay ARCHIVED scout_reject; rescreen_after +30d; rescreen_count=3.",
+  "scout_notes": "Rescreen 2026-12-12: ecuadorshoresrealty.com / mls.mls-ecuador.com / Rentberry / icasas / FazWaz / realtor.com / archive.org direct fetch egress-blocked (domains not in allowlist; curl SSL_ERROR_SYSCALL / WebFetch reject / browser ERR_CONNECTION_CLOSED). WebSearch for ESR1021 / Busios-Buzios turnkey beachfront / Barbasquillo $259,990 / Ecuador Shores Realty returned no sold, offline, or price-update signal. Holding last-known ESR ask $259,990 / HOA $270 (0% vs 2026-11-10 snapshot; no ≥5% price-drop trigger). Rent refresh: no indexed rent-up vs prior Buzios 3BR comps $1,300 (Rentberry 6F / icasas oceanfront) and Barbasquillo $1,200–$1,500. Keep $1,300 → 6.0% gross; HOA-adj (1300−270)×12/259990 ≈ 4.8%. Optimistic $1,500 still 6.9% (need ~$2,167/mo for 10%). No rescreen trigger met. Stay ARCHIVED scout_reject; rescreen_after +30d; rescreen_count=4.",
   "property_type": "condo",
   "building_name": "Edificio Buzios",
   "beds": 3,
@@ -29,6 +29,6 @@
   "workflow_state": "ARCHIVED",
   "scout_decision": "REJECT",
   "archive_reason": "scout_reject",
-  "rescreen_after": "2026-12-10T15:20:00Z",
-  "rescreen_count": 3
+  "rescreen_after": "2027-01-11T00:05:00Z",
+  "rescreen_count": 4
 }
