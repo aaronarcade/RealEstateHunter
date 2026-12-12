@@ -613,9 +613,9 @@
       "agentId": "bc-703394b7-43fe-478f-9c11-750399b24579",
       "runId": "run-53f3199f-d6fa-4775-baaa-77b6c4f3a4a6",
       "agentUrl": "https://cursor.com/agents/bc-703394b7-43fe-478f-9c11-750399b24579",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-11T23:59:49.429Z",
-      "updatedAt": "2026-12-11T23:59:49.429Z"
+      "updatedAt": "2026-12-12T00:00:45.705Z"
     },
     "scout:property:ciudad-del-mar-2br-oceanfront-manta-ec:rescreen-listing": {
       "workKey": "scout:property:ciudad-del-mar-2br-oceanfront-manta-ec:rescreen-listing",
@@ -627,9 +627,9 @@
       "agentId": "bc-099167f0-b7ff-4c43-8b4c-e2872d3192da",
       "runId": "run-4e7fec94-1fd9-4a04-9b3b-727cb2816b81",
       "agentUrl": "https://cursor.com/agents/bc-099167f0-b7ff-4c43-8b4c-e2872d3192da",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-11T23:59:52.580Z",
-      "updatedAt": "2026-12-11T23:59:52.580Z"
+      "updatedAt": "2026-12-12T00:00:47.695Z"
     },
     "scout:property:ciudad-del-mar-3br-condo-manta-ec:rescreen-listing": {
       "workKey": "scout:property:ciudad-del-mar-3br-condo-manta-ec:rescreen-listing",
