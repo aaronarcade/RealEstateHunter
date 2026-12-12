@@ -641,9 +641,9 @@
       "agentId": "bc-00e01bf7-d5c5-4db3-8526-cb821d47fd8d",
       "runId": "run-40d8920e-ae49-499c-b903-e0ecffdf37fc",
       "agentUrl": "https://cursor.com/agents/bc-00e01bf7-d5c5-4db3-8526-cb821d47fd8d",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-12T22:49:49.125Z",
-      "updatedAt": "2026-12-12T22:49:49.125Z"
+      "updatedAt": "2026-12-12T22:50:28.902Z"
     },
     "scout:property:dep-manta-2br-ocean-view-manta-ec:rescreen-listing": {
       "workKey": "scout:property:dep-manta-2br-ocean-view-manta-ec:rescreen-listing",
@@ -669,9 +669,9 @@
       "agentId": "bc-c03c8062-c632-4bc0-9501-d67373ef816f",
       "runId": "run-e134cee7-6824-4055-83e7-2de3f507a472",
       "agentUrl": "https://cursor.com/agents/bc-c03c8062-c632-4bc0-9501-d67373ef816f",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-12T22:49:53.045Z",
-      "updatedAt": "2026-12-12T22:49:53.045Z"
+      "updatedAt": "2026-12-12T22:50:29.142Z"
     },
     "scout:property:edificio-buzios-3br-manta-ec:rescreen-listing": {
       "workKey": "scout:property:edificio-buzios-3br-manta-ec:rescreen-listing",
@@ -683,9 +683,9 @@
       "agentId": "bc-95cfc228-5b10-4a36-aa4a-7c335261adcc",
       "runId": "run-5932fd18-f6bb-4ff9-93fa-e5f7bb0014ad",
       "agentUrl": "https://cursor.com/agents/bc-95cfc228-5b10-4a36-aa4a-7c335261adcc",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-12T22:49:56.984Z",
-      "updatedAt": "2026-12-12T22:49:56.984Z"
+      "updatedAt": "2026-12-12T22:50:29.673Z"
     },
     "scout:property:el-faro-unit-2f-ciudad-del-mar-manta-ec:rescreen-listing": {
       "workKey": "scout:property:el-faro-unit-2f-ciudad-del-mar-manta-ec:rescreen-listing",
