@@ -697,9 +697,9 @@
       "agentId": "bc-a44506e7-3365-43f1-b8ef-b8b02719483a",
       "runId": "run-3cefc236-9545-4c8a-8d0f-ed38d023949e",
       "agentUrl": "https://cursor.com/agents/bc-a44506e7-3365-43f1-b8ef-b8b02719483a",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-13T22:25:02.871Z",
-      "updatedAt": "2026-12-13T22:25:02.871Z"
+      "updatedAt": "2026-12-13T22:26:24.121Z"
     },
     "scout:property:elite-towers-3br-oceanfront-manta-ec:rescreen-listing": {
       "workKey": "scout:property:elite-towers-3br-oceanfront-manta-ec:rescreen-listing",
@@ -711,9 +711,9 @@
       "agentId": "bc-35915024-e156-436d-abdb-3ace0e92fb7e",
       "runId": "run-9edcf89e-d58d-4b46-b608-5eaeda968c02",
       "agentUrl": "https://cursor.com/agents/bc-35915024-e156-436d-abdb-3ace0e92fb7e",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-13T22:25:07.849Z",
-      "updatedAt": "2026-12-13T22:25:07.849Z"
+      "updatedAt": "2026-12-13T22:26:24.474Z"
     },
     "scout:property:fez-manta-unit-210-barbasquillo-manta-ec:rescreen-listing": {
       "workKey": "scout:property:fez-manta-unit-210-barbasquillo-manta-ec:rescreen-listing",
@@ -725,9 +725,9 @@
       "agentId": "bc-c9d11c48-a559-452d-b794-ae33d377ed8c",
       "runId": "run-9309ec10-9e82-4f72-a5dd-65e0e7183ccf",
       "agentUrl": "https://cursor.com/agents/bc-c9d11c48-a559-452d-b794-ae33d377ed8c",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-13T22:25:12.106Z",
-      "updatedAt": "2026-12-13T22:25:12.106Z"
+      "updatedAt": "2026-12-13T22:26:24.867Z"
     },
     "scout:property:fez-manta-unit-405-barbasquillo-manta-ec:rescreen-listing": {
       "workKey": "scout:property:fez-manta-unit-405-barbasquillo-manta-ec:rescreen-listing",
