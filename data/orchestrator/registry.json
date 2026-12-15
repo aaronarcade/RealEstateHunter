@@ -736,12 +736,12 @@
       "subjectId": "fez-manta-unit-405-barbasquillo-manta-ec",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-664f4a27-e55a-4b74-8f5c-a5ee5dc0a667",
-      "runId": "run-ba34c3de-712d-4c09-8984-7db2c35343af",
-      "agentUrl": "https://cursor.com/agents/bc-664f4a27-e55a-4b74-8f5c-a5ee5dc0a667",
-      "status": "ERROR",
-      "createdAt": "2026-11-14T13:51:59.758Z",
-      "updatedAt": "2026-11-14T13:54:04.125Z"
+      "agentId": "bc-30cad8f7-8dd8-4420-818e-47508c46ffb5",
+      "runId": "run-b725dee9-faea-467f-8c17-1cac99567be0",
+      "agentUrl": "https://cursor.com/agents/bc-30cad8f7-8dd8-4420-818e-47508c46ffb5",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-15T02:58:36.984Z",
+      "updatedAt": "2026-12-15T02:58:36.984Z"
     },
     "scout:property:fez-manta-unit-408-barbasquillo-manta-ec:rescreen-listing": {
       "workKey": "scout:property:fez-manta-unit-408-barbasquillo-manta-ec:rescreen-listing",
@@ -750,12 +750,12 @@
       "subjectId": "fez-manta-unit-408-barbasquillo-manta-ec",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-9049c597-108c-4128-9a19-0c188c7ec51b",
-      "runId": "run-9d866842-4cef-41f5-b137-b9bd9025cb1f",
-      "agentUrl": "https://cursor.com/agents/bc-9049c597-108c-4128-9a19-0c188c7ec51b",
-      "status": "ERROR",
-      "createdAt": "2026-11-14T13:52:07.010Z",
-      "updatedAt": "2026-11-14T13:54:10.898Z"
+      "agentId": "bc-57c61052-2807-4a58-b509-5c19d4660dc9",
+      "runId": "run-eff2cb97-d7bd-419b-9149-d3584cf36d39",
+      "agentUrl": "https://cursor.com/agents/bc-57c61052-2807-4a58-b509-5c19d4660dc9",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-15T02:58:40.782Z",
+      "updatedAt": "2026-12-15T02:58:40.782Z"
     },
     "scout:property:grand-bay-3br-corner-manta-ec:rescreen-listing": {
       "workKey": "scout:property:grand-bay-3br-corner-manta-ec:rescreen-listing",
@@ -764,12 +764,12 @@
       "subjectId": "grand-bay-3br-corner-manta-ec",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-8802cfe0-93c5-4f7e-9511-d22de89bba08",
-      "runId": "run-dca40887-2560-45fc-9c69-5fc8273747de",
-      "agentUrl": "https://cursor.com/agents/bc-8802cfe0-93c5-4f7e-9511-d22de89bba08",
-      "status": "ERROR",
-      "createdAt": "2026-11-14T13:52:12.040Z",
-      "updatedAt": "2026-11-14T13:54:11.393Z"
+      "agentId": "bc-4160d4e0-4d09-4993-b9c2-8a80981ffdc2",
+      "runId": "run-ad205d17-e400-4021-b46a-6716f092a757",
+      "agentUrl": "https://cursor.com/agents/bc-4160d4e0-4d09-4993-b9c2-8a80981ffdc2",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-15T02:58:44.762Z",
+      "updatedAt": "2026-12-15T02:58:44.762Z"
     },
     "scout:property:ibiza-3br-barbasquillo-260k-manta-ec:rescreen-listing": {
       "workKey": "scout:property:ibiza-3br-barbasquillo-260k-manta-ec:rescreen-listing",
