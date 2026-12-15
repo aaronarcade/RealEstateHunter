@@ -739,9 +739,9 @@
       "agentId": "bc-30cad8f7-8dd8-4420-818e-47508c46ffb5",
       "runId": "run-b725dee9-faea-467f-8c17-1cac99567be0",
       "agentUrl": "https://cursor.com/agents/bc-30cad8f7-8dd8-4420-818e-47508c46ffb5",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-15T02:58:36.984Z",
-      "updatedAt": "2026-12-15T02:58:36.984Z"
+      "updatedAt": "2026-12-15T03:00:23.359Z"
     },
     "scout:property:fez-manta-unit-408-barbasquillo-manta-ec:rescreen-listing": {
       "workKey": "scout:property:fez-manta-unit-408-barbasquillo-manta-ec:rescreen-listing",
@@ -753,9 +753,9 @@
       "agentId": "bc-57c61052-2807-4a58-b509-5c19d4660dc9",
       "runId": "run-eff2cb97-d7bd-419b-9149-d3584cf36d39",
       "agentUrl": "https://cursor.com/agents/bc-57c61052-2807-4a58-b509-5c19d4660dc9",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-15T02:58:40.782Z",
-      "updatedAt": "2026-12-15T02:58:40.782Z"
+      "updatedAt": "2026-12-15T03:00:23.699Z"
     },
     "scout:property:grand-bay-3br-corner-manta-ec:rescreen-listing": {
       "workKey": "scout:property:grand-bay-3br-corner-manta-ec:rescreen-listing",
@@ -767,9 +767,9 @@
       "agentId": "bc-4160d4e0-4d09-4993-b9c2-8a80981ffdc2",
       "runId": "run-ad205d17-e400-4021-b46a-6716f092a757",
       "agentUrl": "https://cursor.com/agents/bc-4160d4e0-4d09-4993-b9c2-8a80981ffdc2",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-15T02:58:44.762Z",
-      "updatedAt": "2026-12-15T02:58:44.762Z"
+      "updatedAt": "2026-12-15T03:00:23.995Z"
     },
     "scout:property:ibiza-3br-barbasquillo-260k-manta-ec:rescreen-listing": {
       "workKey": "scout:property:ibiza-3br-barbasquillo-260k-manta-ec:rescreen-listing",
