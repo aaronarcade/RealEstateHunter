@@ -823,9 +823,9 @@
       "agentId": "bc-05cd00de-af81-447c-ae6a-30d6a483e57f",
       "runId": "run-fa7480c6-83e8-41cc-a351-db6110807a8d",
       "agentUrl": "https://cursor.com/agents/bc-05cd00de-af81-447c-ae6a-30d6a483e57f",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-16T17:40:06.347Z",
-      "updatedAt": "2026-12-16T17:40:06.347Z"
+      "updatedAt": "2026-12-16T17:41:12.635Z"
     },
     "scout:property:lanzarote-unit-6b-el-murciélago-manta-ec:rescreen-listing": {
       "workKey": "scout:property:lanzarote-unit-6b-el-murciélago-manta-ec:rescreen-listing",
@@ -837,9 +837,9 @@
       "agentId": "bc-f58de720-abda-4a33-b019-19ef3b828662",
       "runId": "run-04406378-3349-4d53-bdfc-837609d3517c",
       "agentUrl": "https://cursor.com/agents/bc-f58de720-abda-4a33-b019-19ef3b828662",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-16T17:40:11.366Z",
-      "updatedAt": "2026-12-16T17:40:11.366Z"
+      "updatedAt": "2026-12-16T17:41:13.632Z"
     },
     "scout:property:nahla-unit-d-106-barbasquillo-manta-ec:rescreen-listing": {
       "workKey": "scout:property:nahla-unit-d-106-barbasquillo-manta-ec:rescreen-listing",
@@ -851,9 +851,9 @@
       "agentId": "bc-5caee47a-75a2-459b-bd5d-6e8828f3a8d2",
       "runId": "run-cce800f9-d051-4373-baa2-100c52bf93a2",
       "agentUrl": "https://cursor.com/agents/bc-5caee47a-75a2-459b-bd5d-6e8828f3a8d2",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-16T17:40:18.455Z",
-      "updatedAt": "2026-12-16T17:40:18.455Z"
+      "updatedAt": "2026-12-16T17:41:13.932Z"
     },
     "scout:property:nahla-unit-d-203-barbasquillo-manta-ec:rescreen-listing": {
       "workKey": "scout:property:nahla-unit-d-203-barbasquillo-manta-ec:rescreen-listing",
