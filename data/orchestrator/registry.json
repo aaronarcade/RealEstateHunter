@@ -1145,9 +1145,9 @@
       "agentId": "bc-66647805-b9ce-4e27-a7d7-bbc8cb1d56ff",
       "runId": "run-4ec7fb0e-479d-42ba-b9e6-4f1726ee6f8e",
       "agentUrl": "https://cursor.com/agents/bc-66647805-b9ce-4e27-a7d7-bbc8cb1d56ff",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-17T13:53:14.451Z",
-      "updatedAt": "2026-12-17T13:53:14.451Z"
+      "updatedAt": "2026-12-17T13:55:50.483Z"
     },
     "scout:property:cuenca-putishi-5br-award-residence-ec:rescreen-listing": {
       "workKey": "scout:property:cuenca-putishi-5br-award-residence-ec:rescreen-listing",
