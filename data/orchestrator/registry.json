@@ -1142,12 +1142,12 @@
       "subjectId": "cuenca-ingenieros-3br-condo-house-ec",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-a79f6f5e-c752-44e4-9cd1-28b890096687",
-      "runId": "run-245033af-5f77-4258-87e2-84509e06f272",
-      "agentUrl": "https://cursor.com/agents/bc-a79f6f5e-c752-44e4-9cd1-28b890096687",
-      "status": "ERROR",
-      "createdAt": "2026-10-18T11:52:17.882Z",
-      "updatedAt": "2026-10-18T11:53:57.714Z"
+      "agentId": "bc-66647805-b9ce-4e27-a7d7-bbc8cb1d56ff",
+      "runId": "run-4ec7fb0e-479d-42ba-b9e6-4f1726ee6f8e",
+      "agentUrl": "https://cursor.com/agents/bc-66647805-b9ce-4e27-a7d7-bbc8cb1d56ff",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-17T13:53:14.451Z",
+      "updatedAt": "2026-12-17T13:53:14.451Z"
     },
     "scout:property:cuenca-putishi-5br-award-residence-ec:rescreen-listing": {
       "workKey": "scout:property:cuenca-putishi-5br-award-residence-ec:rescreen-listing",
