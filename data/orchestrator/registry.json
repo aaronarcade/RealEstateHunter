@@ -904,12 +904,12 @@
       "subjectId": "oceania-4br-beachfront-manta-ec",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-8e9346e4-7559-472b-a4f6-e869681c4486",
-      "runId": "run-499e4b8c-4b1c-4464-92c2-e3c720fd57aa",
-      "agentUrl": "https://cursor.com/agents/bc-8e9346e4-7559-472b-a4f6-e869681c4486",
-      "status": "ERROR",
-      "createdAt": "2026-10-18T11:52:24.497Z",
-      "updatedAt": "2026-10-18T11:53:57.399Z"
+      "agentId": "bc-71d84922-0607-4662-999a-bdf9fddac91d",
+      "runId": "run-34cb1912-c045-4f94-afaf-3c4dd08ac30f",
+      "agentUrl": "https://cursor.com/agents/bc-71d84922-0607-4662-999a-bdf9fddac91d",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-19T12:51:52.371Z",
+      "updatedAt": "2026-12-19T12:51:52.371Z"
     },
     "scout:property:oceania-sky-loft-manta-ec:rescreen-listing": {
       "workKey": "scout:property:oceania-sky-loft-manta-ec:rescreen-listing",
@@ -1156,12 +1156,12 @@
       "subjectId": "cuenca-putishi-5br-award-residence-ec",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-e28c99c3-4bb0-4c3d-af99-ffde3d1dde54",
-      "runId": "run-d74f0e17-cc32-4c8d-846b-f05c0c1b0ed7",
-      "agentUrl": "https://cursor.com/agents/bc-e28c99c3-4bb0-4c3d-af99-ffde3d1dde54",
-      "status": "ERROR",
-      "createdAt": "2026-10-19T14:09:38.811Z",
-      "updatedAt": "2026-10-19T14:17:17.584Z"
+      "agentId": "bc-9ad05404-b08d-40d8-a6ed-89ff3ac186e5",
+      "runId": "run-3a20348f-8a0e-4782-ac70-018761773033",
+      "agentUrl": "https://cursor.com/agents/bc-9ad05404-b08d-40d8-a6ed-89ff3ac186e5",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-19T12:51:40.668Z",
+      "updatedAt": "2026-12-19T12:51:40.668Z"
     },
     "scout:property:nahla-unit-60-barbasquillo-manta-ec:rescreen-listing": {
       "workKey": "scout:property:nahla-unit-60-barbasquillo-manta-ec:rescreen-listing",
@@ -1170,12 +1170,12 @@
       "subjectId": "nahla-unit-60-barbasquillo-manta-ec",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-7a95aa82-db71-4150-8a72-fcb0759e814d",
-      "runId": "run-dded1899-dbb5-480f-8a9e-24d74ff180df",
-      "agentUrl": "https://cursor.com/agents/bc-7a95aa82-db71-4150-8a72-fcb0759e814d",
-      "status": "ERROR",
-      "createdAt": "2026-10-20T12:23:00.215Z",
-      "updatedAt": "2026-10-20T12:26:00.718Z"
+      "agentId": "bc-6e1fdf77-3cc8-4bf7-b59c-219991103644",
+      "runId": "run-b16bc074-fc39-411c-ab4b-b001c2460d61",
+      "agentUrl": "https://cursor.com/agents/bc-6e1fdf77-3cc8-4bf7-b59c-219991103644",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-19T12:51:48.275Z",
+      "updatedAt": "2026-12-19T12:51:48.275Z"
     },
     "scout:property:cuenca-banos-ultramodern-mansion-ec:rescreen-listing": {
       "workKey": "scout:property:cuenca-banos-ultramodern-mansion-ec:rescreen-listing",
