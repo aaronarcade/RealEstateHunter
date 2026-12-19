@@ -907,9 +907,9 @@
       "agentId": "bc-71d84922-0607-4662-999a-bdf9fddac91d",
       "runId": "run-34cb1912-c045-4f94-afaf-3c4dd08ac30f",
       "agentUrl": "https://cursor.com/agents/bc-71d84922-0607-4662-999a-bdf9fddac91d",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-19T12:51:52.371Z",
-      "updatedAt": "2026-12-19T12:51:52.371Z"
+      "updatedAt": "2026-12-19T12:53:26.440Z"
     },
     "scout:property:oceania-sky-loft-manta-ec:rescreen-listing": {
       "workKey": "scout:property:oceania-sky-loft-manta-ec:rescreen-listing",
@@ -1159,9 +1159,9 @@
       "agentId": "bc-9ad05404-b08d-40d8-a6ed-89ff3ac186e5",
       "runId": "run-3a20348f-8a0e-4782-ac70-018761773033",
       "agentUrl": "https://cursor.com/agents/bc-9ad05404-b08d-40d8-a6ed-89ff3ac186e5",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-19T12:51:40.668Z",
-      "updatedAt": "2026-12-19T12:51:40.668Z"
+      "updatedAt": "2026-12-19T12:53:26.764Z"
     },
     "scout:property:nahla-unit-60-barbasquillo-manta-ec:rescreen-listing": {
       "workKey": "scout:property:nahla-unit-60-barbasquillo-manta-ec:rescreen-listing",
@@ -1173,9 +1173,9 @@
       "agentId": "bc-6e1fdf77-3cc8-4bf7-b59c-219991103644",
       "runId": "run-b16bc074-fc39-411c-ab4b-b001c2460d61",
       "agentUrl": "https://cursor.com/agents/bc-6e1fdf77-3cc8-4bf7-b59c-219991103644",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-19T12:51:48.275Z",
-      "updatedAt": "2026-12-19T12:51:48.275Z"
+      "updatedAt": "2026-12-19T12:53:28.026Z"
     },
     "scout:property:cuenca-banos-ultramodern-mansion-ec:rescreen-listing": {
       "workKey": "scout:property:cuenca-banos-ultramodern-mansion-ec:rescreen-listing",
