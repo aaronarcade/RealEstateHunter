@@ -921,9 +921,9 @@
       "agentId": "bc-e5e27b72-d757-482f-8376-cfa03d2cfe6f",
       "runId": "run-9cf78892-8fbc-49f2-8b89-e9bea5f2d437",
       "agentUrl": "https://cursor.com/agents/bc-e5e27b72-d757-482f-8376-cfa03d2cfe6f",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-20T12:57:32.305Z",
-      "updatedAt": "2026-12-20T12:57:32.305Z"
+      "updatedAt": "2026-12-20T12:59:18.508Z"
     },
     "scout:property:orongo-unit-12-barbasquillo-manta-ec:rescreen-listing": {
       "workKey": "scout:property:orongo-unit-12-barbasquillo-manta-ec:rescreen-listing",
@@ -935,9 +935,9 @@
       "agentId": "bc-b4717224-c498-431f-b801-b8901cbb81e6",
       "runId": "run-d023bea9-bc1e-476e-bf57-acf27d56a310",
       "agentUrl": "https://cursor.com/agents/bc-b4717224-c498-431f-b801-b8901cbb81e6",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-20T12:57:36.107Z",
-      "updatedAt": "2026-12-20T12:57:36.107Z"
+      "updatedAt": "2026-12-20T12:59:18.896Z"
     },
     "scout:property:poseidon-2br-under-190k-manta-ec:rescreen-listing": {
       "workKey": "scout:property:poseidon-2br-under-190k-manta-ec:rescreen-listing",
@@ -949,9 +949,9 @@
       "agentId": "bc-64033f66-c145-4044-b584-5ff5ac311c5d",
       "runId": "run-37397d14-728f-4f59-bf5f-54c84280e95e",
       "agentUrl": "https://cursor.com/agents/bc-64033f66-c145-4044-b584-5ff5ac311c5d",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-20T12:57:40.528Z",
-      "updatedAt": "2026-12-20T12:57:40.528Z"
+      "updatedAt": "2026-12-20T12:59:19.240Z"
     },
     "scout:property:poseidon-9f-2br-barbasquillo-manta-ec:rescreen-listing": {
       "workKey": "scout:property:poseidon-9f-2br-barbasquillo-manta-ec:rescreen-listing",
