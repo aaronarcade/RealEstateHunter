@@ -918,12 +918,12 @@
       "subjectId": "oceania-sky-loft-manta-ec",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-671b27bb-c7d8-4578-ac5d-e251376cf124",
-      "runId": "run-22307bfc-23d2-4dc2-b51d-ed827f7e2f6c",
-      "agentUrl": "https://cursor.com/agents/bc-671b27bb-c7d8-4578-ac5d-e251376cf124",
-      "status": "ERROR",
-      "createdAt": "2026-10-19T14:09:43.138Z",
-      "updatedAt": "2026-10-19T14:17:04.150Z"
+      "agentId": "bc-e5e27b72-d757-482f-8376-cfa03d2cfe6f",
+      "runId": "run-9cf78892-8fbc-49f2-8b89-e9bea5f2d437",
+      "agentUrl": "https://cursor.com/agents/bc-e5e27b72-d757-482f-8376-cfa03d2cfe6f",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-20T12:57:32.305Z",
+      "updatedAt": "2026-12-20T12:57:32.305Z"
     },
     "scout:property:orongo-unit-12-barbasquillo-manta-ec:rescreen-listing": {
       "workKey": "scout:property:orongo-unit-12-barbasquillo-manta-ec:rescreen-listing",
@@ -932,12 +932,12 @@
       "subjectId": "orongo-unit-12-barbasquillo-manta-ec",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-b6cf67e4-c57b-45c8-85b0-a7585f486b3d",
-      "runId": "run-cc0ed540-a866-4269-8176-fdeb68f67aef",
-      "agentUrl": "https://cursor.com/agents/bc-b6cf67e4-c57b-45c8-85b0-a7585f486b3d",
-      "status": "ERROR",
-      "createdAt": "2026-10-19T14:09:46.298Z",
-      "updatedAt": "2026-10-19T14:17:04.567Z"
+      "agentId": "bc-b4717224-c498-431f-b801-b8901cbb81e6",
+      "runId": "run-d023bea9-bc1e-476e-bf57-acf27d56a310",
+      "agentUrl": "https://cursor.com/agents/bc-b4717224-c498-431f-b801-b8901cbb81e6",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-20T12:57:36.107Z",
+      "updatedAt": "2026-12-20T12:57:36.107Z"
     },
     "scout:property:poseidon-2br-under-190k-manta-ec:rescreen-listing": {
       "workKey": "scout:property:poseidon-2br-under-190k-manta-ec:rescreen-listing",
@@ -946,12 +946,12 @@
       "subjectId": "poseidon-2br-under-190k-manta-ec",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-42e716d8-0693-4f91-80cb-ccbdc81712fe",
-      "runId": "run-fc613010-c10b-4b25-87f3-e9af631995b0",
-      "agentUrl": "https://cursor.com/agents/bc-42e716d8-0693-4f91-80cb-ccbdc81712fe",
-      "status": "ERROR",
-      "createdAt": "2026-10-20T12:24:58.589Z",
-      "updatedAt": "2026-10-20T12:25:58.680Z"
+      "agentId": "bc-64033f66-c145-4044-b584-5ff5ac311c5d",
+      "runId": "run-37397d14-728f-4f59-bf5f-54c84280e95e",
+      "agentUrl": "https://cursor.com/agents/bc-64033f66-c145-4044-b584-5ff5ac311c5d",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-20T12:57:40.528Z",
+      "updatedAt": "2026-12-20T12:57:40.528Z"
     },
     "scout:property:poseidon-9f-2br-barbasquillo-manta-ec:rescreen-listing": {
       "workKey": "scout:property:poseidon-9f-2br-barbasquillo-manta-ec:rescreen-listing",
