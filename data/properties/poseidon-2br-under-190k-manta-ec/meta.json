@@ -5,16 +5,16 @@
   "listing_url": "https://www.fazwaz.com.ec/en/projects/ecuador/manabi/manta/manta/furnished-22-beachfront-prime-location-under-190k",
   "market_id": "manta-ec",
   "created_at": "2026-08-10T05:00:00Z",
-  "updated_at": "2026-11-19T16:10:53Z",
-  "last_screened_at": "2026-11-19T16:10:53Z",
+  "updated_at": "2026-12-20T13:01:00Z",
+  "last_screened_at": "2026-12-20T13:01:00Z",
   "screening_snapshot": {
     "price": 189000,
     "rough_monthly_rent": 1100,
     "rough_gross_yield": 0.0698,
     "advertised_hoa": null,
-    "screened_at": "2026-11-19T16:10:53Z"
+    "screened_at": "2026-12-20T13:01:00Z"
   },
-  "scout_notes": "Rescreen 2026-11-19: FazWaz direct fetch egress-blocked (www.fazwaz.com.ec / www.fazwaz.com not in allowlist; curl SSL_ERROR_SYSCALL / WebFetch reject). WebSearch for U505900 / furnished-22-beachfront-under-190k / Poseidon Barbasquillo $189k returned no sold, offline, or price-update signal — treat last-known For Sale economics as still marketed (same egress pattern as 2026-10-20 and 2026-09-18 resccreens). Sibling Poseidon 7F RS2600215 (rescreen_after 2026-11-20) and 9F/barbasquillo-2br RS2500096 (rescanned 2026-11-09) still ARCHIVED — building inventory treated as marketed. Holding $189,000 ask / $1,100 size-matched Poseidon 96 m² LTR (0% vs 2026-10-20 snapshot; no rent-up or ≥5% price-drop trigger). HOA still not stated (building alícuota comps $369–$400). Pipeline rent refresh: size-matched $1,100 (Manta Homes D125); optimistic same-building $1,300 (7F / Rentola 135 m²); Barbasquillo 2BR Rentberry $600–$800 / Riva–Poseidon $1,200–$1,300 — rent not up vs snapshot. At $189k + $1,100 → 7.0% gross; optimistic $1,300 still 8.3%. Need ~$1,575/mo for 10% (or ask ≤~$156k at $1,300). No rescreen trigger met. Stay ARCHIVED scout_reject; rescreen_after +30d; rescreen_count=3.",
+  "scout_notes": "Rescreen 2026-12-20: FazWaz direct fetch egress-blocked (www.fazwaz.com.ec / www.fazwaz.com not in allowlist; curl Could not resolve host / WebFetch reject / browser ERR_NAME_NOT_RESOLVED). WebSearch for U505900 / furnished-22-beachfront-prime-location-under-190k / Poseidon Barbasquillo $189k returned no sold, offline, or price-update signal — treat last-known For Sale economics as still marketed (same egress pattern as 2026-11-19, 2026-10-20, and 2026-09-18 resccreens; 2026-09-18 indexed U505900 still For Sale at $189,000 / 96 m² 2/2). Sibling Poseidon 12F RS1800320 rescanned 2026-12-04, barbasquillo-2br RS2500096 rescanned 2026-12-10, and 7F/9F last screened mid-Nov still ARCHIVED — building inventory treated as marketed. Holding $189,000 ask / $1,100 size-matched Poseidon 96 m² LTR (0% vs 2026-11-19 snapshot; no rent-up or ≥5% price-drop trigger). HOA still not stated (building alícuota comps $369–$400). Pipeline rent refresh: size-matched $1,100 (Manta Homes D125); optimistic same-building $1,300 (7F / Rentola 135 m²); Barbasquillo 2BR Rentberry $600–$800 / Riva–Poseidon $1,200–$1,300; Aptología Ecuador city medians (corte 2026-11-14; Quito $950 / Guayaquil $1,000 / Cuenca $650 — no Manta row) do not support uplift — rent not up vs snapshot. At $189k + $1,100 → 7.0% gross; optimistic $1,300 still 8.3%. A ≥5% price cut to ~$179.6k at $1,100 would still be ~7.4%. Need ~$1,575/mo for 10% (or ask ≤~$156k at $1,300 / ≤~$132k at $1,100). No rescreen trigger met. Stay ARCHIVED scout_reject; rescreen_after +30d; rescreen_count=4.",
   "property_type": "condo",
   "building_name": "Poseidon",
   "beds": 2,
@@ -28,6 +28,6 @@
   "workflow_state": "ARCHIVED",
   "scout_decision": "REJECT",
   "archive_reason": "scout_reject",
-  "rescreen_after": "2026-12-19T16:10:53Z",
-  "rescreen_count": 3
+  "rescreen_after": "2027-01-19T13:01:00Z",
+  "rescreen_count": 4
 }
