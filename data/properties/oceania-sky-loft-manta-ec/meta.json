@@ -5,16 +5,16 @@
   "listing_url": "https://www.realtor.com/international/ec/manta-manabi-province/p2/",
   "market_id": "manta-ec",
   "created_at": "2026-08-10T05:00:00Z",
-  "updated_at": "2026-11-18T16:03:26Z",
-  "last_screened_at": "2026-11-18T16:03:26Z",
+  "updated_at": "2026-12-20T13:03:14Z",
+  "last_screened_at": "2026-12-20T13:03:14Z",
   "screening_snapshot": {
     "price": 187000,
     "rough_monthly_rent": 1000,
     "rough_gross_yield": 0.0642,
     "advertised_hoa": 103,
-    "screened_at": "2026-11-18T16:03:26Z"
+    "screened_at": "2026-12-20T13:03:14Z"
   },
-  "scout_notes": "Rescreen 2026-11-18: realtor.com / mls-ecuador.com / bienesraices-ecuador.com direct fetch egress-blocked (allowlist reject / curl SSL_ERROR_SYSCALL / WebFetch reject). WebSearch for RS2600101 / Oceania Sky Loft 180 / $187k returned no sold, offline, or price-update signal — treat last-known Active MLS List Price $187,000 (HOA $103/mo) as still marketed (same egress pattern as 2026-10-19 rescreen). Sibling oceania-4br-beachfront still ARCHIVED — building inventory treated as marketed. Holding $1,000/mo same-building Oceania loft rent (Mantahomes D084 all-in; Murciélago 1BR $750–$900; Torre Marina 1BR pipeline $500 generous LTR) — 0% vs 2026-10-19 snapshot (no rent-up or ≥5% price-drop trigger). At $187k + $1,000 → 6.4% gross; HOA-adj (1000−103)×12/187000 ≈ 5.8%. Optimistic prior $1,500 STR → 9.6% (need ~$1,558 for 10%). No rescreen trigger met. Stay ARCHIVED scout_reject; rescreen_after +30d; rescreen_count=3.",
+  "scout_notes": "Rescreen 2026-12-20: realtor.com / mls-ecuador.com RS2600101 / ecuador.propertyshelf.com / bienesraices-ecuador.com direct fetch egress-blocked (domains not in allowlist; curl Could not resolve host / WebFetch reject / browser ERR_NAME_NOT_RESOLVED). WebSearch for RS2600101 / Oceania Sky Loft 180 / $187k / Edificio Oceania Manta returned no sold, offline, or price-update signal — treat last-known Active MLS List Price $187,000 (HOA $103/mo) as still marketed (same egress pattern as 2026-10-19 and 2026-11-18 resccreens). Sibling oceania-4br-beachfront still ARCHIVED (rescanned 2026-12-19) — building inventory treated as marketed. Holding $1,000/mo same-building Oceania loft rent (Mantahomes D084 all-in; Murciélago 1BR $750–$900; Torre Marina 1BR pipeline $500 generous LTR). Aptologia Ecuador city medians (cut-off 2026-11-14) cover only Quito/Guayaquil/Cuenca — no Manta rent-up signal. Rent 0% vs 2026-11-18 snapshot (no rent-up or ≥5% price-drop trigger). At $187k + $1,000 → 6.4% gross; HOA-adj (1000−103)×12/187000 ≈ 5.8%. Optimistic prior $1,500 STR → 9.6% (need ~$1,558 for 10%). A ≥5% price cut to ~$177,650 would still be ~6.8% gross. No rescreen trigger met. Stay ARCHIVED scout_reject; rescreen_after +30d; rescreen_count=4.",
   "property_type": "condo",
   "building_name": "Oceania",
   "beds": 1,
@@ -29,6 +29,6 @@
   "workflow_state": "ARCHIVED",
   "scout_decision": "REJECT",
   "archive_reason": "scout_reject",
-  "rescreen_after": "2026-12-18T16:03:26Z",
-  "rescreen_count": 3
+  "rescreen_after": "2027-01-19T13:03:14Z",
+  "rescreen_count": 4
 }
