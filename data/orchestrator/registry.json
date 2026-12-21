@@ -960,12 +960,12 @@
       "subjectId": "poseidon-9f-2br-barbasquillo-manta-ec",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-318971f9-b709-4801-b222-e3a99a1d6e81",
-      "runId": "run-eb6b6b80-beab-49df-9d05-de2d4018c287",
-      "agentUrl": "https://cursor.com/agents/bc-318971f9-b709-4801-b222-e3a99a1d6e81",
-      "status": "ERROR",
-      "createdAt": "2026-10-20T12:25:03.731Z",
-      "updatedAt": "2026-10-20T12:26:00.248Z"
+      "agentId": "bc-0f8201e0-f492-4824-adf1-72f1f4a1fbd7",
+      "runId": "run-73b15693-cd3a-4021-9dc1-5d9afbda7177",
+      "agentUrl": "https://cursor.com/agents/bc-0f8201e0-f492-4824-adf1-72f1f4a1fbd7",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-21T16:26:50.835Z",
+      "updatedAt": "2026-12-21T16:26:50.835Z"
     },
     "scout:property:poseidon-unit-7f-barbasquillo-manta-ec:rescreen-listing": {
       "workKey": "scout:property:poseidon-unit-7f-barbasquillo-manta-ec:rescreen-listing",
@@ -974,12 +974,12 @@
       "subjectId": "poseidon-unit-7f-barbasquillo-manta-ec",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-8e18d604-1a7d-465d-bf82-310720881472",
-      "runId": "run-b1fccc2f-21cf-4df4-baca-98d93f3fc1f5",
-      "agentUrl": "https://cursor.com/agents/bc-8e18d604-1a7d-465d-bf82-310720881472",
-      "status": "ERROR",
-      "createdAt": "2026-11-20T15:49:44.545Z",
-      "updatedAt": "2026-11-20T15:51:30.381Z"
+      "agentId": "bc-e01cdd22-e185-4d8e-911a-e3f6577e69cf",
+      "runId": "run-7a937465-1d65-4bd7-91f9-536a5de59005",
+      "agentUrl": "https://cursor.com/agents/bc-e01cdd22-e185-4d8e-911a-e3f6577e69cf",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-21T16:26:54.583Z",
+      "updatedAt": "2026-12-21T16:26:54.583Z"
     },
     "scout:property:riva-di-mare-1br-flavio-reyes-manta-ec:rescreen-listing": {
       "workKey": "scout:property:riva-di-mare-1br-flavio-reyes-manta-ec:rescreen-listing",
@@ -988,12 +988,12 @@
       "subjectId": "riva-di-mare-1br-flavio-reyes-manta-ec",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-dcd424fa-d1e3-41fb-946b-af28193c07f8",
-      "runId": "run-78b1fc79-b9fc-4f18-9dbc-a14d9c792db0",
-      "agentUrl": "https://cursor.com/agents/bc-dcd424fa-d1e3-41fb-946b-af28193c07f8",
-      "status": "ERROR",
-      "createdAt": "2026-11-20T15:49:50.967Z",
-      "updatedAt": "2026-11-20T15:51:37.238Z"
+      "agentId": "bc-57b69b23-2070-497e-af58-28d11818df35",
+      "runId": "run-397e2af0-f133-41f5-bc51-d4bb919eeb57",
+      "agentUrl": "https://cursor.com/agents/bc-57b69b23-2070-497e-af58-28d11818df35",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-21T16:26:58.604Z",
+      "updatedAt": "2026-12-21T16:26:58.604Z"
     },
     "scout:property:riva-di-mare-2br-flavio-reyes-manta-ec:rescreen-listing": {
       "workKey": "scout:property:riva-di-mare-2br-flavio-reyes-manta-ec:rescreen-listing",
