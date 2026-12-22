@@ -1002,12 +1002,12 @@
       "subjectId": "riva-di-mare-2br-flavio-reyes-manta-ec",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-bf452c78-7f5a-45d1-a241-e5c7e8f8fd6c",
-      "runId": "run-87deff5b-6df0-4ca2-bb55-4de4b6252ba9",
-      "agentUrl": "https://cursor.com/agents/bc-bf452c78-7f5a-45d1-a241-e5c7e8f8fd6c",
-      "status": "ERROR",
-      "createdAt": "2026-11-20T15:49:55.121Z",
-      "updatedAt": "2026-11-20T15:51:39.069Z"
+      "agentId": "bc-5f714d2e-f46b-43fa-8a1a-dd1c62cc1596",
+      "runId": "run-4b868512-92db-4adb-bc80-003948c526b5",
+      "agentUrl": "https://cursor.com/agents/bc-5f714d2e-f46b-43fa-8a1a-dd1c62cc1596",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-22T14:42:36.650Z",
+      "updatedAt": "2026-12-22T14:42:36.650Z"
     },
     "scout:property:santa-marianita-3br-oceanfront-manta-ec:rescreen-listing": {
       "workKey": "scout:property:santa-marianita-3br-oceanfront-manta-ec:rescreen-listing",
@@ -1016,12 +1016,12 @@
       "subjectId": "santa-marianita-3br-oceanfront-manta-ec",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-9d2709b9-19c8-4b9b-8483-e315a144018c",
-      "runId": "run-af021630-9588-4700-b12d-e0ff0e98dfb0",
-      "agentUrl": "https://cursor.com/agents/bc-9d2709b9-19c8-4b9b-8483-e315a144018c",
-      "status": "ERROR",
-      "createdAt": "2026-11-21T14:59:29.864Z",
-      "updatedAt": "2026-11-21T15:01:15.166Z"
+      "agentId": "bc-32ff08ae-3415-478e-9894-13307c119a55",
+      "runId": "run-8590fb7e-84bc-4594-a82d-e27a79c8d1e3",
+      "agentUrl": "https://cursor.com/agents/bc-32ff08ae-3415-478e-9894-13307c119a55",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-22T14:42:42.021Z",
+      "updatedAt": "2026-12-22T14:42:42.021Z"
     },
     "scout:property:skorpios-3br-beachfront-manta-ec:rescreen-listing": {
       "workKey": "scout:property:skorpios-3br-beachfront-manta-ec:rescreen-listing",
@@ -1030,12 +1030,12 @@
       "subjectId": "skorpios-3br-beachfront-manta-ec",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-1a22a335-c8fd-4835-9fe3-005cd1f8af51",
-      "runId": "run-2ac7c7aa-2c30-41eb-a24c-1ba2e9eecb24",
-      "agentUrl": "https://cursor.com/agents/bc-1a22a335-c8fd-4835-9fe3-005cd1f8af51",
-      "status": "ERROR",
-      "createdAt": "2026-11-21T14:59:33.996Z",
-      "updatedAt": "2026-11-21T15:01:16.762Z"
+      "agentId": "bc-804a93e1-1140-4af4-9888-2678ea82019f",
+      "runId": "run-739d920e-48f1-423a-acd6-0a13bfc40d47",
+      "agentUrl": "https://cursor.com/agents/bc-804a93e1-1140-4af4-9888-2678ea82019f",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-22T14:42:45.938Z",
+      "updatedAt": "2026-12-22T14:42:45.938Z"
     },
     "scout:property:skyline-1br-presale-manta-ec:rescreen-listing": {
       "workKey": "scout:property:skyline-1br-presale-manta-ec:rescreen-listing",
