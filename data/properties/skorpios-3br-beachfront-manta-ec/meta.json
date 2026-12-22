@@ -5,16 +5,16 @@
   "listing_url": "https://www.realtor.com/international/ec/manta-manabi-province/p3/",
   "market_id": "manta-ec",
   "created_at": "2026-08-10T05:00:00Z",
-  "updated_at": "2026-11-21T15:00:09Z",
-  "last_screened_at": "2026-11-21T15:00:09Z",
+  "updated_at": "2026-12-22T14:47:00Z",
+  "last_screened_at": "2026-12-22T14:47:00Z",
   "screening_snapshot": {
     "price": 599000,
     "rough_monthly_rent": 1200,
     "rough_gross_yield": 0.024,
     "advertised_hoa": 444,
-    "screened_at": "2026-11-21T15:00:09Z"
+    "screened_at": "2026-12-22T14:47:00Z"
   },
-  "scout_notes": "Rescreen 2026-11-21: realtor.com /p3/ + trivo.com.ec/propiedades/skorpios + Properati/icasas/LuxuryEstate/FazWaz/Rentberry/ESR/MLS direct fetch egress-blocked (domains not in allowlist; curl SSL_ERROR_SYSCALL / WebFetch reject). WebSearch for Skorpios Manta 3BR / $599k / Trivo Unidades / Luquim $699k / RS2400944 returned no sold, offline, or price-update signal. Pipeline peers grand-bay-3br (2026-11-14) and oceania-4br (2026-11-18) still cite same El Murciélago / Malecón 3BR rent band — treat inventory as still marketed. Holding last-known Trivo 3BR ask $599,000 / HOA (alícuota) $444 (0% vs 2026-10-22 snapshot; no ≥5% drop trigger). Rent refresh from pipeline El Murciélago / Malecón 3BR comps still held: FazWaz U4124306 160 m² $1,200; Rentberry Malecón 169 m² $1,800; Oceania luxury duplex $2,500 — rent not up vs snapshot $1,200. Keep $1,200 → 2.4% gross; HOA-adj (1200−444)×12/599000 ≈ 1.5%. Optimistic $1,800 still 3.6%. Need ~$4,992/mo for 10% (or ask ≤~$144k at $1,200). No rescreen trigger met. Stay ARCHIVED scout_reject; rescreen_after +30d; rescreen_count=3.",
+  "scout_notes": "Rescreen 2026-12-22: realtor.com /p3/ + trivo.com.ec/propiedades/skorpios + Properati/icasas/LuxuryEstate/FazWaz/Rentberry/ESR/MLS/Luquim/archive.org direct fetch egress-blocked (domains not in allowlist; curl Could not resolve host / WebFetch reject / browser ERR_NAME_NOT_RESOLVED). WebSearch for Skorpios Manta 3BR / $599k / Trivo Unidades / Luquim $699k / RS2400944 returned no sold, offline, or price-update signal. GitHub code search for Skorpios Manta returned no listing hits. Pipeline peers grand-bay-3br (2026-12-15), oceania-4br (2026-12-19), 3br-oceanfront-gem (2026-12-09), elite-towers (2026-12-13), and santa-marianita (2026-12-22) still cite same El Murciélago / Malecón / oceanfront 3BR rent band — treat inventory as still marketed. Holding last-known Trivo 3BR ask $599,000 / HOA (alícuota) $444 (0% vs 2026-11-21 snapshot; no ≥5% drop trigger). Rent refresh from pipeline El Murciélago / Malecón 3BR comps still held: FazWaz U4124306 160 m² $1,200; Rentberry Malecón 169 m² $1,800; Oceania luxury duplex $2,500; Aptología Ecuador city medians (corte 2026-11-14; Quito $950 / Guayaquil $1,000 / Cuenca $650 — no Manta row) do not support a rent uplift. Rent not up vs snapshot $1,200. Keep $1,200 → 2.4% gross; HOA-adj (1200−444)×12/599000 ≈ 1.5%. Optimistic $1,800 still 3.6% / $2,500 still 5.0%. A ≥5% price cut to ~$569,050 would still be ~2.5% gross. Need ~$4,992/mo for 10% (or ask ≤~$144k at $1,200). No rescreen trigger met. Stay ARCHIVED scout_reject; rescreen_after +30d; rescreen_count=4.",
   "property_type": "condo",
   "building_name": "Skorpios",
   "beds": 3,
@@ -23,11 +23,11 @@
   "rough_monthly_rent": 1200,
   "rough_gross_yield": 0.024,
   "advertised_hoa": 444,
-  "rent_source": "FazWaz U4124306 El Murciélago 160m² 3BR LTR $1,200; Rentberry Malecón 169m² beachfront $1,800 — using $1,200 base (live portals egress-blocked)",
+  "rent_source": "FazWaz U4124306 El Murciélago 160m² 3BR LTR $1,200; Rentberry Malecón 169m² beachfront $1,800 — using $1,200 base; Aptología EC city medians no Manta (live portals egress-blocked)",
   "rent_confidence": "MEDIUM",
   "workflow_state": "ARCHIVED",
   "scout_decision": "REJECT",
   "archive_reason": "scout_reject",
-  "rescreen_after": "2026-12-21T15:00:09Z",
-  "rescreen_count": 3
+  "rescreen_after": "2027-01-21T14:47:00Z",
+  "rescreen_count": 4
 }
