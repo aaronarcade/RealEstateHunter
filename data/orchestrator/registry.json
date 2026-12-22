@@ -1005,9 +1005,9 @@
       "agentId": "bc-5f714d2e-f46b-43fa-8a1a-dd1c62cc1596",
       "runId": "run-4b868512-92db-4adb-bc80-003948c526b5",
       "agentUrl": "https://cursor.com/agents/bc-5f714d2e-f46b-43fa-8a1a-dd1c62cc1596",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-22T14:42:36.650Z",
-      "updatedAt": "2026-12-22T14:42:36.650Z"
+      "updatedAt": "2026-12-22T14:44:44.191Z"
     },
     "scout:property:santa-marianita-3br-oceanfront-manta-ec:rescreen-listing": {
       "workKey": "scout:property:santa-marianita-3br-oceanfront-manta-ec:rescreen-listing",
@@ -1019,9 +1019,9 @@
       "agentId": "bc-32ff08ae-3415-478e-9894-13307c119a55",
       "runId": "run-8590fb7e-84bc-4594-a82d-e27a79c8d1e3",
       "agentUrl": "https://cursor.com/agents/bc-32ff08ae-3415-478e-9894-13307c119a55",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-22T14:42:42.021Z",
-      "updatedAt": "2026-12-22T14:42:42.021Z"
+      "updatedAt": "2026-12-22T14:44:44.647Z"
     },
     "scout:property:skorpios-3br-beachfront-manta-ec:rescreen-listing": {
       "workKey": "scout:property:skorpios-3br-beachfront-manta-ec:rescreen-listing",
@@ -1033,9 +1033,9 @@
       "agentId": "bc-804a93e1-1140-4af4-9888-2678ea82019f",
       "runId": "run-739d920e-48f1-423a-acd6-0a13bfc40d47",
       "agentUrl": "https://cursor.com/agents/bc-804a93e1-1140-4af4-9888-2678ea82019f",
-      "status": "ACTIVE",
+      "status": "ERROR",
       "createdAt": "2026-12-22T14:42:45.938Z",
-      "updatedAt": "2026-12-22T14:42:45.938Z"
+      "updatedAt": "2026-12-22T14:44:45.070Z"
     },
     "scout:property:skyline-1br-presale-manta-ec:rescreen-listing": {
       "workKey": "scout:property:skyline-1br-presale-manta-ec:rescreen-listing",
