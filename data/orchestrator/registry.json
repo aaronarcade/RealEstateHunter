@@ -1044,12 +1044,12 @@
       "subjectId": "skyline-1br-presale-manta-ec",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-5e33c92e-4100-46ce-b0ae-583b3e128e76",
-      "runId": "run-aa6e5a99-4cde-47c9-b1b4-ea5b2d419dcd",
-      "agentUrl": "https://cursor.com/agents/bc-5e33c92e-4100-46ce-b0ae-583b3e128e76",
-      "status": "ERROR",
-      "createdAt": "2026-11-21T14:59:38.028Z",
-      "updatedAt": "2026-11-21T15:01:17.043Z"
+      "agentId": "bc-7c63e10a-af35-4653-a19c-8a1c8b669f55",
+      "runId": "run-7aafb9e9-53b5-4aa5-8c46-ae8176740218",
+      "agentUrl": "https://cursor.com/agents/bc-7c63e10a-af35-4653-a19c-8a1c8b669f55",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-23T14:30:20.287Z",
+      "updatedAt": "2026-12-23T14:30:20.287Z"
     },
     "scout:property:torre-elit-1br-ciudad-del-mar-manta-ec:rescreen-listing": {
       "workKey": "scout:property:torre-elit-1br-ciudad-del-mar-manta-ec:rescreen-listing",
@@ -1058,12 +1058,12 @@
       "subjectId": "torre-elit-1br-ciudad-del-mar-manta-ec",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-f446eb24-b13d-4d2e-b46a-e7c4b10976e8",
-      "runId": "run-624869d9-9958-48ba-956d-13b84503a7f0",
-      "agentUrl": "https://cursor.com/agents/bc-f446eb24-b13d-4d2e-b46a-e7c4b10976e8",
-      "status": "ERROR",
-      "createdAt": "2026-11-22T14:57:39.947Z",
-      "updatedAt": "2026-11-22T14:59:13.347Z"
+      "agentId": "bc-09267997-9dc5-47dd-bfbc-835986a603a4",
+      "runId": "run-9df4de88-1b22-47bc-b973-e15fe7157ec9",
+      "agentUrl": "https://cursor.com/agents/bc-09267997-9dc5-47dd-bfbc-835986a603a4",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-23T14:30:25.750Z",
+      "updatedAt": "2026-12-23T14:30:25.750Z"
     },
     "scout:property:torre-marina-1br-el-murciélago-manta-ec:rescreen-listing": {
       "workKey": "scout:property:torre-marina-1br-el-murciélago-manta-ec:rescreen-listing",
@@ -1072,12 +1072,12 @@
       "subjectId": "torre-marina-1br-el-murciélago-manta-ec",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-04be2a56-5a83-44d5-a009-db1b7140ffcc",
-      "runId": "run-caa64ced-d257-42fd-93e4-97faf8baf9a0",
-      "agentUrl": "https://cursor.com/agents/bc-04be2a56-5a83-44d5-a009-db1b7140ffcc",
-      "status": "ERROR",
-      "createdAt": "2026-11-22T14:57:44.016Z",
-      "updatedAt": "2026-11-22T14:59:13.690Z"
+      "agentId": "bc-ece4eee3-359d-431a-bc80-69fff3806af0",
+      "runId": "run-a757be0e-ea5a-431a-9ed8-8c13417c6a3b",
+      "agentUrl": "https://cursor.com/agents/bc-ece4eee3-359d-431a-bc80-69fff3806af0",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-23T14:30:31.575Z",
+      "updatedAt": "2026-12-23T14:30:31.575Z"
     },
     "scout:property:torremarina-unit-3f-el-murciélago-manta-ec:rescreen-listing": {
       "workKey": "scout:property:torremarina-unit-3f-el-murciélago-manta-ec:rescreen-listing",
