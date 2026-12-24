@@ -1086,12 +1086,12 @@
       "subjectId": "torremarina-unit-3f-el-murciélago-manta-ec",
       "action": "rescreen-listing",
       "branch": "main",
-      "agentId": "bc-c4b09e41-8e8f-4eca-9264-fd88e31d9a16",
-      "runId": "run-dd2e0eac-f50c-4a4f-b5e9-3e49979ed604",
-      "agentUrl": "https://cursor.com/agents/bc-c4b09e41-8e8f-4eca-9264-fd88e31d9a16",
-      "status": "ERROR",
-      "createdAt": "2026-11-22T14:57:52.755Z",
-      "updatedAt": "2026-11-22T14:59:15.612Z"
+      "agentId": "bc-c96df94e-6e3a-47ca-be0f-1bf695011480",
+      "runId": "run-7fd718e6-266c-4fdd-8a02-0e822f70753e",
+      "agentUrl": "https://cursor.com/agents/bc-c96df94e-6e3a-47ca-be0f-1bf695011480",
+      "status": "ACTIVE",
+      "createdAt": "2026-12-24T14:30:34.007Z",
+      "updatedAt": "2026-12-24T14:30:34.007Z"
     },
     "scout:property:17462-front-beach-rd-unit-31c-panama-city-beach-fl:rescreen-listing": {
       "workKey": "scout:property:17462-front-beach-rd-unit-31c-panama-city-beach-fl:rescreen-listing",
